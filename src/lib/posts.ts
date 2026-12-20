@@ -58,6 +58,16 @@ export function formatDate(dateString: string, lang: 'fr' | 'en' = 'fr'): string
   }).format(date)
 }
 
+export function formatDateShort(dateString: string, lang: 'fr' | 'en' = 'fr', withYear = false): string {
+  const date = new Date(dateString)
+  if (isNaN(date.getTime())) return dateString
+  return new Intl.DateTimeFormat(lang === 'fr' ? 'fr-FR' : 'en-US', {
+    day: 'numeric',
+    month: 'short',
+    ...(withYear ? { year: 'numeric' as const } : {})
+  }).format(date)
+}
+
 export function getSlugFromFilename(filename: string): string {
   if (!filename || typeof filename !== 'string') {
     if (import.meta.env.DEV) {

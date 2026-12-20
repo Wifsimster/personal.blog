@@ -1,7 +1,7 @@
 ---
 import PostList from '@/components/PostList.astro'
 import { groupByYear, filterTags } from '@/lib/listing'
-import { langPrefix, t } from '@/lib/i18n'
+import { homePath, langPrefix, t } from '@/lib/i18n'
 import { getAllTags } from '@/posts'
 import type { Post } from '@/lib/posts'
 import type { Language } from '@/types/i18n'
@@ -16,9 +16,10 @@ const { lang, posts, currentTag } = Astro.props
 const tagCounts = getAllTags()
 const availableTags = filterTags()
 const years = groupByYear(posts)
-const pill = 'shrink-0 whitespace-nowrap px-3 py-1.5 text-sm rounded-full transition-colors focus-ring'
-const pillIdle = 'bg-gray-100 dark:bg-zinc-800 text-gray-700 dark:text-zinc-300 hover:bg-primary-100 dark:hover:bg-primary-900 hover:text-primary-700 dark:hover:text-primary-300'
-const pillActive = 'bg-primary-600 dark:bg-primary-500 text-white'
+const tab = 'shrink-0 whitespace-nowrap py-2 text-[0.9375rem] border-b-2 transition-colors focus-ring'
+const tabIdle = 'border-transparent text-gray-500 dark:text-zinc-400 hover:text-gray-900 dark:hover:text-zinc-100'
+const tabActive = 'border-primary-600 dark:border-primary-400 text-gray-900 dark:text-zinc-100 font-semibold'
+const yearCount = (n: number) => t(lang, n === 1 ? 'home.postsCount' : 'home.postsCountPlural', { count: String(n) })
 ---
 <section
   class="mb-16"
@@ -27,42 +28,45 @@ const pillActive = 'bg-primary-600 dark:bg-primary-500 text-white'
   data-mode={currentTag ? 'tag' : 'home'}
   data-count-one={t(lang, 'home.postsCount')}
   data-count-many={t(lang, 'home.postsCountPlural')}
-  data-pill-idle={pillIdle}
-  data-pill-active={pillActive}
+  data-pill-idle={tabIdle}
+  data-pill-active={tabActive}
 >
-  <div class="mb-6">
-    <div class="relative">
-      <input
-        type="text"
-        data-listing-search
-        placeholder={t(lang, 'home.searchPlaceholderCount', { count: String(posts.length) })}
-        class="w-full px-4 py-2 text-sm border border-gray-300 dark:border-zinc-700 rounded-lg bg-white dark:bg-zinc-800 text-gray-900 dark:text-zinc-100 placeholder-gray-500 dark:placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-primary-500 dark:focus:ring-primary-400 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-zinc-900 pr-10"
-      />
-      <div data-listing-count hidden class="absolute right-3 top-1/2 transform -translate-y-1/2 text-sm text-gray-400 dark:text-zinc-500 pointer-events-none"></div>
-      <button
-        type="button"
-        data-listing-clear-search
-        hidden
-        class="absolute right-3 top-1/2 transform -translate-y-1/2 rounded text-gray-500 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-300 transition-colors focus-ring"
-        aria-label="Clear search"
-      >
-        <i class="pi pi-times text-sm"></i>
-      </button>
-    </div>
+  <div class="relative">
+    <i class="pi pi-search absolute left-0 top-1/2 -translate-y-1/2 text-gray-400 dark:text-zinc-500" aria-hidden="true"></i>
+    <input
+      type="text"
+      data-listing-search
+      placeholder={t(lang, 'home.searchPlaceholderCount', { count: String(posts.length) })}
+      aria-label={t(lang, 'home.searchPlaceholderCount', { count: String(posts.length) })}
+      class="w-full pl-7 py-2.5 text-[0.9375rem] bg-transparent border-0 border-b border-gray-200 dark:border-zinc-800 rounded-none text-gray-900 dark:text-zinc-100 placeholder-gray-500 dark:placeholder-zinc-400 focus:outline-none focus:border-primary-500 dark:focus:border-primary-400 pr-10"
+    />
+    <div data-listing-count hidden class="absolute right-0 top-1/2 -translate-y-1/2 text-sm text-gray-400 dark:text-zinc-500 pointer-events-none"></div>
+    <button
+      type="button"
+      data-listing-clear-search
+      hidden
+      class="absolute right-0 top-1/2 -translate-y-1/2 rounded text-gray-500 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-300 transition-colors focus-ring"
+      aria-label="Clear search"
+    >
+      <i class="pi pi-times text-sm"></i>
+    </button>
   </div>
 
-  <div class="mb-6">
-    <div class="flex gap-2 flex-nowrap overflow-x-auto no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible">
-      {availableTags.map((tag) => currentTag ? (
-        <a href={`${langPrefix(lang)}/tags/${encodeURIComponent(tag)}`} class:list={[pill, tag === currentTag ? pillActive : pillIdle]}>
-          {tag} ({tagCounts[tag]})
-        </a>
-      ) : (
-        <button type="button" data-tag-filter={tag} aria-pressed="false" class:list={[pill, pillIdle]}>
-          {tag} ({tagCounts[tag]})
-        </button>
-      ))}
-    </div>
+  <div class="mt-3 mb-8 flex gap-x-6 flex-nowrap overflow-x-auto no-scrollbar -mx-6 px-6 sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible">
+    {currentTag ? (
+      <a href={homePath(lang)} class:list={[tab, tabIdle]}>{t(lang, 'home.allTags')}</a>
+    ) : (
+      <button type="button" data-tag-filter="" aria-pressed="true" class:list={[tab, tabActive]}>{t(lang, 'home.allTags')}</button>
+    )}
+    {availableTags.map((tag) => currentTag ? (
+      <a href={`${langPrefix(lang)}/tags/${encodeURIComponent(tag)}`} class:list={[tab, tag === currentTag ? tabActive : tabIdle]}>
+        {tag}<sup class="ml-0.5 text-[0.6875rem] opacity-75">{tagCounts[tag]}</sup>
+      </a>
+    ) : (
+      <button type="button" data-tag-filter={tag} aria-pressed="false" class:list={[tab, tabIdle]}>
+        {tag}<sup class="ml-0.5 text-[0.6875rem] opacity-75">{tagCounts[tag]}</sup>
+      </button>
+    ))}
   </div>
 
   <div data-listing-clear-filters hidden class="mb-6">
@@ -76,10 +80,10 @@ const pillActive = 'bg-primary-600 dark:bg-primary-500 text-white'
 
   <div data-listing-results class="space-y-10" hidden={posts.length === 0}>
     {years.map((group) => (
-      <div data-year-group class="space-y-5">
-        <h2 class="flex justify-between items-center text-2xl font-bold text-gray-900 dark:text-zinc-100 border-b border-gray-200 dark:border-zinc-800 pb-2">
+      <div data-year-group>
+        <h2 class="flex justify-between items-baseline text-xs font-semibold uppercase tracking-[0.16em] text-gray-500 dark:text-zinc-400 border-b border-gray-900 dark:border-zinc-100 pb-2">
           <span>{group.year}</span>
-          <span data-year-count class="text-sm text-gray-500 dark:text-zinc-400 font-normal">({group.posts.length})</span>
+          <span data-year-count>{yearCount(group.posts.length)}</span>
         </h2>
         <PostList posts={group.posts} lang={lang} />
       </div>
