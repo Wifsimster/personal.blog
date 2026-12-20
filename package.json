@@ -1,6 +1,6 @@
 {
   "name": "wifsimster-blog",
-  "version": "1.39.15",
+  "version": "1.39.16",
   "description": "Blog personnel",
   "type": "module",
   "scripts": {
