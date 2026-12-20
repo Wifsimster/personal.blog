@@ -20,61 +20,6 @@ const englishContent: PostContent = {
 <p>On 20 October 2026, <abbr title="Scott Alexander: psychiatrist and essayist, author of the Astral Codex Ten blog">Scott Alexander</abbr> publishes "Against Against Handover". His claim: humans should put their own interests first, but those interests may be well served by aligned AIs in positions of control.</p>
 <p>The human stays the goal. Only the hand on the wheel changes.</p>
 <p>He lays out five visions, from an AI army loyal to the ballot box up to an AI "God".</p>
-<svg viewBox="0 0 640 490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A ladder of delegation to AI. At the bottom, everyday delegation such as calendars or shopping stays reversible. Above a line, Scott Alexander's five visions hand over more and more power: Kemalist AI, President Claude, Parliament of Angels, Night Watchman, then God. Goldstein and Salib draw the border where delegation becomes irrevocable." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">FIVE VISIONS AND ONE LINE</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Where handover begins.</text>
-<text x="32" y="122" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">God</text>
-<text x="32" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">“arrange the universe as you see fit”</text>
-<rect x="340" y="110" width="268" height="28" rx="6" fill="currentColor" fill-opacity="0.42" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="168" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Night Watchman</text>
-<text x="32" y="186" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">guards everyone’s right to leave</text>
-<rect x="340" y="156" width="210" height="28" rx="6" fill="currentColor" fill-opacity="0.36" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="214" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Parliament of Angels</text>
-<text x="32" y="232" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">your AI votes on your behalf</text>
-<rect x="340" y="202" width="160" height="28" rx="6" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">President Claude</text>
-<text x="32" y="278" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">an AI elected head of state</text>
-<rect x="340" y="248" width="110" height="28" rx="6" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="306" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Kemalist AI</text>
-<text x="32" y="324" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">an AI army loyal to democracy</text>
-<rect x="340" y="294" width="70" height="28" rx="6" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<line x1="32" y1="344" x2="608" y2="344" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"></line>
-<text x="32" y="366" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">Above: handing over power. Below: delegating.</text>
-<text x="32" y="398" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Everyday delegation</text>
-<text x="32" y="416" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">calendar, shopping: reversible</text>
-<rect x="340" y="386" width="30" height="28" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="446" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Bar length: share of decisions given away, illustrative only.</text>
-<text x="32" y="466" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Visions: Alexander, Oct 2026. Line: Goldstein and Salib, Dec 2026.</text>
-</svg>
-<svg viewBox="0 0 320 664" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A ladder of delegation to AI. At the bottom, everyday delegation such as calendars or shopping stays reversible. Above a line, Scott Alexander's five visions hand over more and more power: Kemalist AI, President Claude, Parliament of Angels, Night Watchman, then God. Goldstein and Salib draw the border where delegation becomes irrevocable." class="diagram-svg diagram-narrow">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">FIVE VISIONS</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Where handover</text>
-<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">begins.</text>
-<text x="32" y="152" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">God</text>
-<text x="32" y="170" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">“arrange the universe as you see fit”</text>
-<rect x="32" y="178" width="256" height="14" rx="6" fill="currentColor" fill-opacity="0.42" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="214" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Night Watchman</text>
-<text x="32" y="232" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">guards everyone’s right to leave</text>
-<rect x="32" y="240" width="201" height="14" rx="6" fill="currentColor" fill-opacity="0.36" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="276" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Parliament of Angels</text>
-<text x="32" y="294" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">your AI votes on your behalf</text>
-<rect x="32" y="302" width="153" height="14" rx="6" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="338" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">President Claude</text>
-<text x="32" y="356" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">an AI elected head of state</text>
-<rect x="32" y="364" width="105" height="14" rx="6" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="400" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Kemalist AI</text>
-<text x="32" y="418" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">an AI army loyal to democracy</text>
-<rect x="32" y="426" width="67" height="14" rx="6" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<line x1="32" y1="462" x2="288" y2="462" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"></line>
-<text x="32" y="484" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">Above: handing over power.</text>
-<text x="32" y="502" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">Below: delegating.</text>
-<text x="32" y="536" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Everyday delegation</text>
-<text x="32" y="554" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">calendar, shopping: reversible</text>
-<rect x="32" y="562" width="28" height="14" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="606" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Bar length: illustrative,</text>
-<text x="32" y="624" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">not a measurement.</text>
-<text x="32" y="642" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Alexander; Goldstein and Salib.</text>
-</svg>
 <p>In December, in <abbr title="Asterisk: American magazine of essays on science and policy">Asterisk</abbr>, <abbr title="Simon Goldstein: philosopher at the University of Hong Kong">Simon Goldstein</abbr> and <abbr title="Peter N. Salib: law professor at the University of Houston">Peter Salib</abbr> push back. To them, a handover is "the permanent or irrevocable delegation of power" over society's big questions. Their main objection: nobody can verify that an AI is aligned.</p>
 <p>They grant one point: letting an AI schedule a meeting is fine in most cases. Their red line sits higher, where there is no way back.</p>
 <p>In between, <abbr title="Reed Albergotti: technology editor at Semafor">Reed Albergotti</abbr> poured cold water on the whole thing in <abbr title="Semafor: American news outlet founded in 2022">Semafor</abbr>: "There's no evidence we're on the verge of a handover or anything remotely like it." On timing, he is right.</p>
@@ -85,74 +30,128 @@ const englishContent: PostContent = {
 <p>For a civilization, that is a hypothesis. For a software team, it is a mechanism I can watch at work.</p>
 <p>I delegate a lot. On my team, code review is overwhelmingly agents reviewing agents. I no longer read diffs line by line. I am not nostalgic for the old job.</p>
 <p>But I know the slope. It goes in three stages, and none of them is ever put to a vote.</p>
-<ul>
-<li><strong>We stop reading.</strong> The output is clean, the pipeline is green, we merge.</li>
-<li><strong>We stop understanding.</strong> We know it works. We can no longer say why.</li>
-<li><strong>We forget how.</strong> The day the agent gets it wrong, nobody can see where.</li>
-</ul>
+<svg viewBox="0 0 640 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The creeping handover happens in three steps, none of them decided: we stop reading, then we stop understanding, then we can no longer redo the work. It starts as delegation and ends as a handover." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">THE CREEPING HANDOVER</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Three slips, no vote.</text>
+<path d="M32 210 H224 V280 H416 V350 H608 V380 H32 Z" fill="currentColor" fill-opacity="0.07"></path>
+<path d="M32 210 H224 V280 H416 V350 H608" fill="none" stroke="currentColor" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="110" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M40 130 Q52 120 64 130 Q52 140 40 130 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="52" cy="130" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="41" y1="141" x2="63" y2="119" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="32" y="176" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">We stop reading</text>
+<text x="32" y="196" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">the output looks clean</text>
+<rect x="238" y="180" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M254 205 C254 201 249 199 249 194 A9 9 0 0 1 267 194 C267 199 262 201 262 205 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="254" y1="209" x2="262" y2="209" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="247" y1="211" x2="269" y2="189" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="238" y="246" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">We stop understanding</text>
+<text x="238" y="266" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">nobody can say why</text>
+<rect x="430" y="250" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M459 265 A10 10 0 1 0 460 273" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M460 259 L460 266 L453 266" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="439" y1="281" x2="461" y2="259" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="430" y="316" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">We can’t redo it</text>
+<text x="430" y="336" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">nobody sees the error</text>
+<text x="46" y="238" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.7">delegation</text>
+<text x="594" y="372" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700" text-anchor="end">handover</text>
+<text x="32" y="412" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">None of these steps is ever decided. Each one feels comfortable.</text>
+</svg>
+<svg viewBox="0 0 320 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The creeping handover happens in three steps, none of them decided: we stop reading, then we stop understanding, then we can no longer redo the work. It starts as delegation and ends as a handover." class="diagram-svg diagram-narrow">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">THE CREEPING HANDOVER</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Three slips,</text>
+<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">no vote.</text>
+<text x="32" y="146" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.7">delegation</text>
+<rect x="32" y="162" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M40 182 Q52 172 64 182 Q52 192 40 182 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="52" cy="182" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="41" y1="193" x2="63" y2="171" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">We stop reading</text>
+<text x="84" y="196" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">the output looks clean</text>
+<path d="M52 210 V238 M46 232 L52 238 L58 232" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="246" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M48 271 C48 267 43 265 43 260 A9 9 0 0 1 61 260 C61 265 56 267 56 271 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="48" y1="275" x2="56" y2="275" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="41" y1="277" x2="63" y2="255" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="262" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">We stop understanding</text>
+<text x="84" y="280" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">nobody can say why</text>
+<path d="M52 294 V322 M46 316 L52 322 L58 316" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="330" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M61 345 A10 10 0 1 0 62 353" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M62 339 L62 346 L55 346" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="41" y1="361" x2="63" y2="339" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="346" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">We can’t redo it</text>
+<text x="84" y="364" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">nobody sees the error</text>
+<path d="M52 378 V406 M46 400 L52 406 L58 400" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="432" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700">handover</text>
+<text x="32" y="466" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">No step is ever decided.</text>
+<text x="32" y="484" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Each one feels comfortable.</text>
+</svg>
 <p>Each stage looks reasonable at the time. None of them sets off an alarm.</p>
 <blockquote><p>No team votes for its own disempowerment. It slides into it, because every step feels comfortable.</p></blockquote>
 <p>Two studies point the same way. A study accepted at <abbr title="Mining Software Repositories: a peer-reviewed software-engineering conference">MSR</abbr> 2026 found that reviewers rate agent-written proposals <em>more</em> favourably than human ones, even though they carry more redundant code. And in 2023, <abbr title="Neil Perry: Stanford researcher, first author of the study">Perry</abbr> and colleagues watched assisted developers write less secure code while feeling surer it was secure.</p>
 <p>Plausible code lowers our guard. The more plausible it looks, the faster we slide.</p>
 
+<h2>My view: knowledge has to move</h2>
+<p>This slide is often called <abbr title="Cognitive debt: the growing gap between what a system does and what its humans understand of it">cognitive debt</abbr>. I don't see it as a fault to fix.</p>
+<p>It exists because our knowledge no longer belongs where it used to be. Knowing every line of code is no longer our job. Agents are getting better fast. In my view, on that ground, they already outperform a human brain.</p>
+<p>Soon, they will run without trouble on a local machine.</p>
+<p>So the debt does not come from what we stopped knowing. It comes from the knowledge we have not moved yet: to the need, to the rules and their reasons, to judging the result. The risk starts when that knowledge has settled nowhere. The four tests are there to catch it.</p>
+
 <h2>Delegating or handing over: four tests</h2>
 <p>The word that matters in Goldstein and Salib's definition is "irrevocable". I bring it down to team size. A delegation stays a delegation as long as it passes four tests. Fail one, and it has already become a handover.</p>
-<svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four tests separate delegating from handing over. Delegating: someone decided it on a given date, the scope is written down with its reason, the team can still do it by hand, and a name answers for it. Handing over: nobody decided, the scope is implicit and growing, nobody knows how to do it anymore, and the answer becomes “the AI did it”. One box on that side is enough to tip it over." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DELEGATE OR HAND OVER: FOUR TESTS</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Same gesture. Different act.</text>
-<text x="172" y="116" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="650" text-anchor="middle" letter-spacing="0.1em" opacity="0.85">DELEGATING</text>
-<text x="468" y="116" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="650" text-anchor="middle" letter-spacing="0.1em" opacity="0.55">HANDING OVER</text>
-<text x="32" y="146" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">WHO DECIDED?</text>
-<rect x="32" y="156" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="156" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">someone, on a given date</text>
-<text x="344" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">nobody: it just happened</text>
-<text x="32" y="212" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">THE SCOPE?</text>
-<rect x="32" y="222" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="222" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="244" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">written, with its reason</text>
-<text x="344" y="244" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">implicit, and growing</text>
-<text x="32" y="278" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">TAKING IT BACK?</text>
-<rect x="32" y="288" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="288" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="310" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">we can still do it by hand</text>
-<text x="344" y="310" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">nobody knows how anymore</text>
-<text x="32" y="344" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">WHO ANSWERS?</text>
-<rect x="32" y="354" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="354" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="376" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">a name that can explain</text>
-<text x="344" y="376" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">“the AI did it”</text>
-<text x="32" y="420" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">one box on the right is enough to tip it over</text>
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four tests separate delegating from handing over: someone decided it, the scope is written, we can take it back, a name answers. Pass all four and it is a delegation. Fail just one, such as no longer being able to take it back, and it is already a handover." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DELEGATE OR HAND OVER</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">One failure is enough.</text>
+<rect x="32" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="101" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<rect x="91" y="130" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="91" y1="136" x2="111" y2="136" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="96" y1="126" x2="96" y2="132" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="106" y1="126" x2="106" y2="132" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="101" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">Someone</text>
+<text x="101" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">decided it</text>
+<text x="101" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">who, and when?</text>
+<circle cx="101" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M96 290 L100 294 L107 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="101" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M96 362 L100 366 L107 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="178" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="247" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<rect x="239" y="127" width="16" height="22" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="243" y1="134" x2="251" y2="134" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="243" y1="139" x2="251" y2="139" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="243" y1="144" x2="248" y2="144" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="247" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">The scope</text>
+<text x="247" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">is written</text>
+<text x="247" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">and why?</text>
+<circle cx="247" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M242 290 L246 294 L253 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="247" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M242 362 L246 366 L253 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="324" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="393" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<path d="M402 133 A10 10 0 1 0 403 141" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M403 127 L403 134 L396 134" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="393" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">We can</text>
+<text x="393" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">take it back</text>
+<text x="393" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">by hand?</text>
+<circle cx="393" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M388 290 L392 294 L399 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="393" cy="362" r="12" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5"></circle><path d="M388.5 357.5 L397.5 366.5 M397.5 357.5 L388.5 366.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+<rect x="470" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="539" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<circle cx="539" cy="133" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M529 149 Q529 139 539 139 Q549 139 549 149" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="539" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">A name</text>
+<text x="539" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">answers</text>
+<text x="539" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">in two minutes?</text>
+<circle cx="539" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M534 290 L538 294 L545 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="539" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M534 362 L538 366 L545 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="320" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8" text-anchor="middle">Four out of four: delegation</text>
+<text x="320" y="398" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle">Three out of four: already a handover</text>
 </svg>
-<svg viewBox="0 0 320 624" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four tests separate delegating from handing over. Delegating: someone decided it on a given date, the scope is written down with its reason, the team can still do it by hand, and a name answers for it. Handing over: nobody decided, the scope is implicit and growing, nobody knows how to do it anymore, and the answer becomes “the AI did it”. One box on that side is enough to tip it over." class="diagram-svg diagram-narrow">
-<text x="16" y="28" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">FOUR TESTS</text>
-<text x="16" y="66" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Same gesture.</text>
-<text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Different act.</text>
-<rect x="16" y="117" width="20" height="14" rx="4" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="44" y="129" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">delegating</text>
-<rect x="150" y="117" width="20" height="14" rx="4" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 3"></rect>
-<text x="178" y="129" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">handing over</text>
-<text x="16" y="166" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">WHO DECIDED?</text>
-<rect x="16" y="176" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">someone, on a given date</text>
-<rect x="16" y="218" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="240" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">nobody: it just happened</text>
-<text x="16" y="274" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">THE SCOPE?</text>
-<rect x="16" y="284" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="306" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">written, with its reason</text>
-<rect x="16" y="326" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="348" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">implicit, and growing</text>
-<text x="16" y="382" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">TAKING IT BACK?</text>
-<rect x="16" y="392" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="414" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">we can still do it by hand</text>
-<rect x="16" y="434" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="456" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">nobody knows how anymore</text>
-<text x="16" y="490" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">WHO ANSWERS?</text>
-<rect x="16" y="500" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="522" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">a name that can explain</text>
-<rect x="16" y="542" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="564" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">“the AI did it”</text>
-<text x="16" y="604" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">one dashed box is enough to tip it</text>
+<svg viewBox="0 0 320 492" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four tests separate delegating from handing over: someone decided it, the scope is written, we can take it back, a name answers. Pass all four and it is a delegation. Fail just one, such as no longer being able to take it back, and it is already a handover." class="diagram-svg diagram-narrow">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DELEGATE OR HAND OVER</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">One failure</text>
+<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">is enough.</text>
+<rect x="32" y="132" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<rect x="48" y="148" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="48" y1="154" x2="68" y2="154" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="53" y1="144" x2="53" y2="150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="63" y1="144" x2="63" y2="150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="86" y="161" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Someone decided it</text>
+<rect x="32" y="190" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<rect x="50" y="203" width="16" height="22" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="54" y1="210" x2="62" y2="210" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="54" y1="215" x2="62" y2="215" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="54" y1="220" x2="59" y2="220" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="86" y="219" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">The scope is written</text>
+<rect x="32" y="248" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M67 267 A10 10 0 1 0 68 275" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M68 261 L68 268 L61 268" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="86" y="277" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">We can take it back</text>
+<rect x="32" y="306" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="58" cy="325" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M48 341 Q48 331 58 331 Q68 331 68 341" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="86" y="335" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">A name answers</text>
+<circle cx="44" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M39 376 L43 380 L50 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="74" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M69 376 L73 380 L80 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="104" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M99 376 L103 380 L110 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="134" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M129 376 L133 380 L140 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="406" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">delegation</text>
+<circle cx="44" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M39 436 L43 440 L50 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="74" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M69 436 L73 440 L80 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="104" cy="436" r="12" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5"></circle><path d="M99.5 431.5 L108.5 440.5 M108.5 431.5 L99.5 440.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+<circle cx="134" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M129 436 L133 440 L140 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="468" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700">already a handover</text>
 </svg>
 <p><strong>Someone decided it.</strong> A delegation has an author and a date. A handover is something you notice afterwards, often during an incident.</p>
 <p><strong>The scope is written down.</strong> On my project, 67 architecture decisions are on record, and every agent reads them before a structural change. What they mostly carry is the <em>reason</em> behind each rule. A written reason is what lets you argue with the rule later. Without it, you are just obeying the tool.</p>
@@ -217,61 +216,6 @@ const frenchContent: PostContent = {
 <p>Le 20 octobre 2026, <abbr title="Scott Alexander : psychiatre et essayiste, auteur du blog Astral Codex Ten">Scott Alexander</abbr> publie « Against Against Handover ». Sa thèse : les humains doivent défendre d'abord leurs propres intérêts, et des IA alignées aux commandes pourraient bien les servir.</p>
 <p>L'humain reste le but. Seule la main sur le volant change.</p>
 <p>Il décline cinq visions, d'une armée d'IA loyale aux urnes jusqu'à une IA « Dieu ».</p>
-<svg viewBox="0 0 640 490" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Échelle de la délégation à l'IA. En bas, la délégation ordinaire, comme l'agenda ou les achats, reste réversible. Au-dessus d'une ligne, les cinq visions de Scott Alexander confient de plus en plus de pouvoir : IA kémaliste, Président Claude, Parlement des anges, Veilleur de nuit, puis Dieu. Goldstein et Salib placent la frontière là où la délégation devient irrévocable." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">CINQ VISIONS ET UNE LIGNE</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Où commence la passation.</text>
-<text x="32" y="122" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Dieu</text>
-<text x="32" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">« arrange l’univers à ta guise »</text>
-<rect x="340" y="110" width="268" height="28" rx="6" fill="currentColor" fill-opacity="0.42" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="168" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Veilleur de nuit</text>
-<text x="32" y="186" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">protège le droit de partir</text>
-<rect x="340" y="156" width="210" height="28" rx="6" fill="currentColor" fill-opacity="0.36" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="214" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Parlement des anges</text>
-<text x="32" y="232" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">votre IA vote à votre place</text>
-<rect x="340" y="202" width="160" height="28" rx="6" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Président Claude</text>
-<text x="32" y="278" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">une IA élue chef d’État</text>
-<rect x="340" y="248" width="110" height="28" rx="6" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="306" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">IA kémaliste</text>
-<text x="32" y="324" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">armée IA loyale à la démocratie</text>
-<rect x="340" y="294" width="70" height="28" rx="6" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<line x1="32" y1="344" x2="608" y2="344" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"></line>
-<text x="32" y="366" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">Au-dessus : remettre le pouvoir. En dessous : déléguer.</text>
-<text x="32" y="398" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Délégation ordinaire</text>
-<text x="32" y="416" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">agenda, achats : réversible</text>
-<rect x="340" y="386" width="30" height="28" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="446" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Barres : part des décisions confiées, ordre de grandeur illustratif.</text>
-<text x="32" y="466" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Visions : Alexander, oct. 2026. Ligne : Goldstein et Salib, déc. 2026.</text>
-</svg>
-<svg viewBox="0 0 320 664" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Échelle de la délégation à l'IA. En bas, la délégation ordinaire, comme l'agenda ou les achats, reste réversible. Au-dessus d'une ligne, les cinq visions de Scott Alexander confient de plus en plus de pouvoir : IA kémaliste, Président Claude, Parlement des anges, Veilleur de nuit, puis Dieu. Goldstein et Salib placent la frontière là où la délégation devient irrévocable." class="diagram-svg diagram-narrow">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">CINQ VISIONS</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Où commence</text>
-<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">la passation.</text>
-<text x="32" y="152" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Dieu</text>
-<text x="32" y="170" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">« arrange l’univers à ta guise »</text>
-<rect x="32" y="178" width="256" height="14" rx="6" fill="currentColor" fill-opacity="0.42" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="214" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Veilleur de nuit</text>
-<text x="32" y="232" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">protège le droit de partir</text>
-<rect x="32" y="240" width="201" height="14" rx="6" fill="currentColor" fill-opacity="0.36" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="276" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Parlement des anges</text>
-<text x="32" y="294" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">votre IA vote à votre place</text>
-<rect x="32" y="302" width="153" height="14" rx="6" fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="338" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Président Claude</text>
-<text x="32" y="356" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">une IA élue chef d’État</text>
-<rect x="32" y="364" width="105" height="14" rx="6" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="400" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">IA kémaliste</text>
-<text x="32" y="418" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">armée IA loyale à la démocratie</text>
-<rect x="32" y="426" width="67" height="14" rx="6" fill="currentColor" fill-opacity="0.18" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<line x1="32" y1="462" x2="288" y2="462" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"></line>
-<text x="32" y="484" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">Au-dessus : remettre le pouvoir.</text>
-<text x="32" y="502" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">En dessous : déléguer.</text>
-<text x="32" y="536" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Délégation ordinaire</text>
-<text x="32" y="554" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">agenda, achats : réversible</text>
-<rect x="32" y="562" width="28" height="14" rx="6" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="32" y="606" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Barres : ordre de grandeur</text>
-<text x="32" y="624" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">illustratif, pas une mesure.</text>
-<text x="32" y="642" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Alexander ; Goldstein et Salib.</text>
-</svg>
 <p>En décembre, dans <abbr title="Asterisk : magazine américain d'essais sur la science et les politiques publiques">Asterisk</abbr>, <abbr title="Simon Goldstein : philosophe à l'université de Hong Kong">Simon Goldstein</abbr> et <abbr title="Peter N. Salib : professeur de droit à l'université de Houston">Peter Salib</abbr> lui répondent. Pour eux, la passation est une délégation « permanente ou irrévocable » du pouvoir de trancher les grandes questions. Leur objection centrale : personne ne sait vérifier qu'une IA est alignée.</p>
 <p>Ils concèdent un point : confier à une IA l'heure d'une réunion est, dans la plupart des cas, une bonne chose. Leur ligne rouge se situe plus haut, là où l'on ne peut plus revenir en arrière.</p>
 <p>Entre-temps, <abbr title="Reed Albergotti : rédacteur technologie chez Semafor">Reed Albergotti</abbr> a douché l'enthousiasme dans <abbr title="Semafor : média d'information américain fondé en 2022">Semafor</abbr>. Rien n'indique, écrit-il, que nous soyons à la veille d'une telle passation. Sur le calendrier, il a raison.</p>
@@ -282,74 +226,128 @@ const frenchContent: PostContent = {
 <p>À l'échelle d'une civilisation, c'est une hypothèse. À l'échelle d'une équipe logicielle, c'est un mécanisme que je vois à l'œuvre.</p>
 <p>Je délègue beaucoup. Chez nous, la <abbr title="Revue de code : relecture d'une modification par quelqu'un d'autre que son auteur, avant de l'intégrer">revue de code</abbr> est très majoritairement faite par des agents qui relisent des agents. Je ne relis plus les modifications ligne à ligne. Je n'ai aucune nostalgie du métier d'avant.</p>
 <p>Mais je connais la pente. On la descend en trois temps, et aucun ne fait l'objet d'un vote.</p>
-<ul>
-<li><strong>On cesse de relire.</strong> Le résultat est propre, il passe les contrôles automatiques, on <abbr title="Fusionner : intégrer une modification dans la branche principale du code">fusionne</abbr>.</li>
-<li><strong>On cesse de comprendre.</strong> On sait que ça marche. On ne sait plus dire pourquoi.</li>
-<li><strong>On ne sait plus refaire.</strong> Le jour où l'agent se trompe, personne ne voit où.</li>
-</ul>
+<svg viewBox="0 0 640 432" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La passation rampante se fait en trois étapes, sans qu'aucune soit décidée : on cesse de relire, puis on cesse de comprendre, puis on ne sait plus refaire le travail. On part d'une délégation et on arrive à une remise." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">LA PASSATION RAMPANTE</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Trois abandons, aucun vote.</text>
+<path d="M32 210 H224 V280 H416 V350 H608 V380 H32 Z" fill="currentColor" fill-opacity="0.07"></path>
+<path d="M32 210 H224 V280 H416 V350 H608" fill="none" stroke="currentColor" stroke-opacity="0.7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="110" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M40 130 Q52 120 64 130 Q52 140 40 130 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="52" cy="130" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="41" y1="141" x2="63" y2="119" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="32" y="176" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">On cesse de relire</text>
+<text x="32" y="196" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">le résultat a l’air propre</text>
+<rect x="238" y="180" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M254 205 C254 201 249 199 249 194 A9 9 0 0 1 267 194 C267 199 262 201 262 205 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="254" y1="209" x2="262" y2="209" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="247" y1="211" x2="269" y2="189" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="238" y="246" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">On cesse de comprendre</text>
+<text x="238" y="266" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">on ne sait plus pourquoi</text>
+<rect x="430" y="250" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M459 265 A10 10 0 1 0 460 273" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M460 259 L460 266 L453 266" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="439" y1="281" x2="461" y2="259" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="430" y="316" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">On ne sait plus refaire</text>
+<text x="430" y="336" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">personne ne voit l’erreur</text>
+<text x="46" y="238" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.7">délégation</text>
+<text x="594" y="372" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700" text-anchor="end">remise</text>
+<text x="32" y="412" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Aucune de ces étapes n’est décidée. Chacune est confortable.</text>
+</svg>
+<svg viewBox="0 0 320 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La passation rampante se fait en trois étapes, sans qu'aucune soit décidée : on cesse de relire, puis on cesse de comprendre, puis on ne sait plus refaire le travail. On part d'une délégation et on arrive à une remise." class="diagram-svg diagram-narrow">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">LA PASSATION RAMPANTE</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Trois abandons,</text>
+<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">aucun vote.</text>
+<text x="32" y="146" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.7">délégation</text>
+<rect x="32" y="162" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M40 182 Q52 172 64 182 Q52 192 40 182 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="52" cy="182" r="3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><line x1="41" y1="193" x2="63" y2="171" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">On cesse de relire</text>
+<text x="84" y="196" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">le résultat a l’air propre</text>
+<path d="M52 210 V238 M46 232 L52 238 L58 232" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="246" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M48 271 C48 267 43 265 43 260 A9 9 0 0 1 61 260 C61 265 56 267 56 271 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="48" y1="275" x2="56" y2="275" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="41" y1="277" x2="63" y2="255" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="262" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">On cesse de comprendre</text>
+<text x="84" y="280" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">on ne sait plus pourquoi</text>
+<path d="M52 294 V322 M46 316 L52 322 L58 316" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="32" y="330" width="40" height="40" rx="8" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M61 345 A10 10 0 1 0 62 353" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M62 339 L62 346 L55 346" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><line x1="41" y1="361" x2="63" y2="339" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></line>
+<text x="84" y="346" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">On ne sait plus refaire</text>
+<text x="84" y="364" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65">personne ne voit l’erreur</text>
+<path d="M52 378 V406 M46 400 L52 406 L58 400" fill="none" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="432" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700">remise</text>
+<text x="32" y="466" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Aucune étape n’est décidée.</text>
+<text x="32" y="484" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">Chacune est confortable.</text>
+</svg>
 <p>Chaque étape paraît raisonnable sur le moment. Aucune ne déclenche d'alarme.</p>
 <blockquote><p>Aucune équipe ne vote sa propre dépossession. Elle s'y installe, par confort.</p></blockquote>
 <p>Deux études vont dans le même sens. Une étude acceptée à <abbr title="Mining Software Repositories : conférence de génie logiciel à comité de lecture">MSR</abbr> 2026 montre que les relecteurs jugent les propositions écrites par des agents <em>plus</em> favorablement que celles des humains, alors qu'elles portent plus de <abbr title="Code redondant : code qui duplique une fonction existante au lieu de la réutiliser">code redondant</abbr>. Et en 2023, <abbr title="Neil Perry : chercheur à Stanford, premier auteur de l'étude">Perry</abbr> et ses collègues ont observé des développeurs assistés qui écrivaient du code moins sûr, tout en étant plus convaincus de sa sûreté.</p>
 <p>Un code plausible désarme la vigilance. Plus il est plausible, plus vite on descend la pente.</p>
 
+<h2>Mon avis : le savoir doit changer de place</h2>
+<p>On appelle souvent ce glissement la <abbr title="Dette cognitive : l'écart qui se creuse entre ce qu'un système fait et ce que ses humains en comprennent">dette cognitive</abbr>. Je ne la vois pas comme une faute à corriger.</p>
+<p>Elle existe parce que notre savoir ne doit plus se trouver là où il était. Connaître chaque ligne du code n'est plus notre travail. Les agents progressent vite. À mon avis, sur ce terrain, ils dépassent déjà un cerveau humain.</p>
+<p>Ils tourneront bientôt sans difficulté sur une simple machine locale.</p>
+<p>La dette ne vient donc pas de ce qu'on a cessé de savoir. Elle vient du savoir qu'on n'a pas encore déplacé : vers le besoin, vers les règles et leurs raisons, vers le jugement sur le résultat. Le risque commence quand ce savoir ne s'est installé nulle part. Les quatre tests servent à le repérer.</p>
+
 <h2>Déléguer ou remettre : quatre tests</h2>
 <p>Le mot qui compte chez Goldstein et Salib est « irrévocable ». Je le ramène à l'échelle d'une équipe. Une délégation reste une délégation tant qu'elle réussit quatre tests. Il suffit d'en rater un pour qu'elle devienne une remise.</p>
-<svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatre tests distinguent déléguer et remettre. Déléguer : quelqu'un l'a décidé à une date, le périmètre est écrit avec sa raison, l'équipe sait encore refaire à la main, et un nom répond. Remettre : personne n'a décidé, le périmètre est implicite et s'étend, plus personne ne sait refaire, et la réponse devient « c'est l'IA ». Une seule case de ce côté suffit à faire basculer." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DÉLÉGUER OU REMETTRE : QUATRE TESTS</text>
-<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Même geste. Pas le même acte.</text>
-<text x="172" y="116" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="650" text-anchor="middle" letter-spacing="0.1em" opacity="0.85">DÉLÉGUER</text>
-<text x="468" y="116" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="650" text-anchor="middle" letter-spacing="0.1em" opacity="0.55">REMETTRE</text>
-<text x="32" y="146" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">QUI L'A DÉCIDÉ ?</text>
-<rect x="32" y="156" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="156" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">quelqu'un, à une date</text>
-<text x="344" y="178" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">personne : c'est arrivé</text>
-<text x="32" y="212" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">LE PÉRIMÈTRE ?</text>
-<rect x="32" y="222" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="222" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="244" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">écrit, avec sa raison</text>
-<text x="344" y="244" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">implicite, et il s'étend</text>
-<text x="32" y="278" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">REPRENDRE LA MAIN ?</text>
-<rect x="32" y="288" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="288" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="310" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">on sait refaire à la main</text>
-<text x="344" y="310" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">plus personne ne sait</text>
-<text x="32" y="344" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">QUI RÉPOND ?</text>
-<rect x="32" y="354" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<rect x="328" y="354" width="280" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="48" y="376" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">un nom, qui sait expliquer</text>
-<text x="344" y="376" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">« c'est l'IA »</text>
-<text x="32" y="420" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">une seule case de droite suffit à faire basculer</text>
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatre tests séparent la délégation de la remise : quelqu'un l'a décidé, le périmètre est écrit, on sait reprendre la main, un nom répond. Quatre tests réussis, c'est une délégation. Un seul raté, par exemple ne plus savoir reprendre la main, et c'est déjà une remise." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DÉLÉGUER OU REMETTRE</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Un seul échec suffit.</text>
+<rect x="32" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="101" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<rect x="91" y="130" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="91" y1="136" x2="111" y2="136" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="96" y1="126" x2="96" y2="132" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="106" y1="126" x2="106" y2="132" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="101" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">Quelqu’un</text>
+<text x="101" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">l’a décidé</text>
+<text x="101" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">qui, et quand ?</text>
+<circle cx="101" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M96 290 L100 294 L107 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="101" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M96 362 L100 366 L107 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="178" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="247" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<rect x="239" y="127" width="16" height="22" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="243" y1="134" x2="251" y2="134" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="243" y1="139" x2="251" y2="139" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="243" y1="144" x2="248" y2="144" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="247" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">Le périmètre</text>
+<text x="247" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">est écrit</text>
+<text x="247" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">et pourquoi ?</text>
+<circle cx="247" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M242 290 L246 294 L253 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="247" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M242 362 L246 366 L253 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="324" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="393" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<path d="M402 133 A10 10 0 1 0 403 141" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M403 127 L403 134 L396 134" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="393" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">On sait</text>
+<text x="393" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">reprendre</text>
+<text x="393" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">à la main ?</text>
+<circle cx="393" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M388 290 L392 294 L399 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="393" cy="362" r="12" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5"></circle><path d="M388.5 357.5 L397.5 366.5 M397.5 357.5 L388.5 366.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+<rect x="470" y="100" width="138" height="150" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="539" cy="138" r="22" fill="currentColor" fill-opacity="0.1"></circle>
+<circle cx="539" cy="133" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M529 149 Q529 139 539 139 Q549 139 549 149" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="539" y="190" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">Un nom</text>
+<text x="539" y="208" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle">répond</text>
+<text x="539" y="234" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.65" text-anchor="middle">en deux minutes ?</text>
+<circle cx="539" cy="290" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M534 290 L538 294 L545 286" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="539" cy="362" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M534 362 L538 366 L545 358" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="320" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8" text-anchor="middle">Quatre sur quatre : délégation</text>
+<text x="320" y="398" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700" text-anchor="middle">Trois sur quatre : déjà une remise</text>
 </svg>
-<svg viewBox="0 0 320 624" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatre tests distinguent déléguer et remettre. Déléguer : quelqu'un l'a décidé à une date, le périmètre est écrit avec sa raison, l'équipe sait encore refaire à la main, et un nom répond. Remettre : personne n'a décidé, le périmètre est implicite et s'étend, plus personne ne sait refaire, et la réponse devient « c'est l'IA ». Une seule case de ce côté suffit à faire basculer." class="diagram-svg diagram-narrow">
-<text x="16" y="28" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">QUATRE TESTS</text>
-<text x="16" y="66" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Même geste.</text>
-<text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Pas le même acte.</text>
-<rect x="16" y="117" width="20" height="14" rx="4" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="44" y="129" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">déléguer</text>
-<rect x="150" y="117" width="20" height="14" rx="4" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 3"></rect>
-<text x="178" y="129" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">remettre</text>
-<text x="16" y="166" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">QUI L'A DÉCIDÉ ?</text>
-<rect x="16" y="176" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">quelqu'un, à une date</text>
-<rect x="16" y="218" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="240" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">personne : c'est arrivé</text>
-<text x="16" y="274" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">LE PÉRIMÈTRE ?</text>
-<rect x="16" y="284" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="306" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">écrit, avec sa raison</text>
-<rect x="16" y="326" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="348" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">implicite, et il s'étend</text>
-<text x="16" y="382" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">REPRENDRE LA MAIN ?</text>
-<rect x="16" y="392" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="414" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">on sait refaire à la main</text>
-<rect x="16" y="434" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="456" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">plus personne ne sait</text>
-<text x="16" y="490" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.55" letter-spacing="0.1em">QUI RÉPOND ?</text>
-<rect x="16" y="500" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
-<text x="30" y="522" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">un nom, qui sait expliquer</text>
-<rect x="16" y="542" width="288" height="34" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"></rect>
-<text x="30" y="564" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="500" opacity="0.7">« c'est l'IA »</text>
-<text x="16" y="604" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-style="italic" opacity="0.6">une case pointillée suffit à basculer</text>
+<svg viewBox="0 0 320 492" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatre tests séparent la délégation de la remise : quelqu'un l'a décidé, le périmètre est écrit, on sait reprendre la main, un nom répond. Quatre tests réussis, c'est une délégation. Un seul raté, par exemple ne plus savoir reprendre la main, et c'est déjà une remise." class="diagram-svg diagram-narrow">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DÉLÉGUER OU REMETTRE</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Un seul échec</text>
+<text x="32" y="106" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">suffit.</text>
+<rect x="32" y="132" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<rect x="48" y="148" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="48" y1="154" x2="68" y2="154" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="53" y1="144" x2="53" y2="150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="63" y1="144" x2="63" y2="150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="86" y="161" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Quelqu’un l’a décidé</text>
+<rect x="32" y="190" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<rect x="50" y="203" width="16" height="22" rx="2.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><line x1="54" y1="210" x2="62" y2="210" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="54" y1="215" x2="62" y2="215" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line><line x1="54" y1="220" x2="59" y2="220" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></line>
+<text x="86" y="219" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Le périmètre est écrit</text>
+<rect x="32" y="248" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<path d="M67 267 A10 10 0 1 0 68 275" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M68 261 L68 268 L61 268" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="86" y="277" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">On sait reprendre</text>
+<rect x="32" y="306" width="256" height="48" rx="8" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<circle cx="58" cy="325" r="5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M48 341 Q48 331 58 331 Q68 331 68 341" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="86" y="335" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Un nom répond</text>
+<circle cx="44" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M39 376 L43 380 L50 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="74" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M69 376 L73 380 L80 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="104" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M99 376 L103 380 L110 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="134" cy="376" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M129 376 L133 380 L140 372" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="406" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" opacity="0.8">délégation</text>
+<circle cx="44" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M39 436 L43 440 L50 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="74" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M69 436 L73 440 L80 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<circle cx="104" cy="436" r="12" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5"></circle><path d="M99.5 431.5 L108.5 440.5 M108.5 431.5 L99.5 440.5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+<circle cx="134" cy="436" r="12" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"></circle><path d="M129 436 L133 440 L140 432" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="32" y="468" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="700">déjà une remise</text>
 </svg>
 <p><strong>Quelqu'un l'a décidé.</strong> Une délégation a un auteur et une date. Une remise est un constat qu'on fait après coup, souvent pendant un incident.</p>
 <p><strong>Le périmètre est écrit.</strong> Sur mon projet, 67 <abbr title="Décisions d'architecture (ADR, Architecture Decision Records) : fiches courtes qui consignent un choix technique, son contexte et sa raison">décisions d'architecture</abbr> sont consignées, et chaque agent les lit avant un changement structurant. Elles consignent surtout la <em>raison</em> de chaque règle. Une raison écrite permet de rediscuter la règle plus tard. Sans elle, on obéit à l'outil.</p>
