@@ -56,6 +56,7 @@ import { metadata as sdlcChain08MergeMetadata, getContent as getSdlcChain08Merge
 import { metadata as sdlcChain09DeliveryMetadata, getContent as getSdlcChain09DeliveryContent } from './SdlcChain09Delivery'
 import { metadata as sdlcChain10QualificationMetadata, getContent as getSdlcChain10QualificationContent } from './SdlcChain10Qualification'
 import { metadata as sdlcChain11MeasureMetadata, getContent as getSdlcChain11MeasureContent } from './SdlcChain11Measure'
+import { metadata as handoverismMetadata, getContent as getHandoverismContent } from './Handoverism'
 
 export interface PostEntry {
   metadata: PostMetadata
@@ -246,6 +247,10 @@ const postRegistry: Record<string, PostEntry> = {
   'software-factory': {
     metadata: softwareFactoryMetadata,
     getContent: getSoftwareFactoryContent
+  },
+  'handoverism': {
+    metadata: handoverismMetadata,
+    getContent: getHandoverismContent
   },
   'sdlc-chain-01-need': {
     metadata: sdlcChain01NeedMetadata,
