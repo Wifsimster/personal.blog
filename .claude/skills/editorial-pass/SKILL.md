@@ -47,6 +47,8 @@ once, e.g. « Le mot vient de l'anglais *handover*, la passation. »):
 
 Keep: `TL;DR` (house format), product and paper titles, tags.
 
+Avoid English-shaped conditionals: « Qu'un seul échoue, et c'est déjà une remise » (calque of "Fail one, and…") → « Il suffit d'en rater un pour qu'elle devienne une remise. »
+
 Then reread every sentence aloud in your head. Fix calques and stiff
 constructions: « Méthode inconnue, essai que je n'ai pas pu lire » → « La
 méthode est inconnue, et je n'ai pas pu lire son essai. »

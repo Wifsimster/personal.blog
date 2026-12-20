@@ -293,7 +293,7 @@ const frenchContent: PostContent = {
 <p>Un code plausible désarme la vigilance. Plus il est plausible, plus vite on descend la pente.</p>
 
 <h2>Déléguer ou remettre : quatre tests</h2>
-<p>Le mot qui compte chez Goldstein et Salib est « irrévocable ». Je le ramène à l'échelle d'une équipe. Une délégation reste une délégation tant qu'elle passe quatre tests. Qu'un seul échoue, et c'est déjà une remise.</p>
+<p>Le mot qui compte chez Goldstein et Salib est « irrévocable ». Je le ramène à l'échelle d'une équipe. Une délégation reste une délégation tant qu'elle réussit quatre tests. Il suffit d'en rater un pour qu'elle devienne une remise.</p>
 <svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Quatre tests distinguent déléguer et remettre. Déléguer : quelqu'un l'a décidé à une date, le périmètre est écrit avec sa raison, l'équipe sait encore refaire à la main, et un nom répond. Remettre : personne n'a décidé, le périmètre est implicite et s'étend, plus personne ne sait refaire, et la réponse devient « c'est l'IA ». Une seule case de ce côté suffit à faire basculer." class="diagram-svg diagram-wide">
 <text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.14em">DÉLÉGUER OU REMETTRE : QUATRE TESTS</text>
 <text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Même geste. Pas le même acte.</text>
