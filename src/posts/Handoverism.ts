@@ -7,7 +7,7 @@ export const metadata: PostMetadata = {
 }
 
 const englishContent: PostContent = {
-  title: "Handoverism: Nobody Will Sign the Handover",
+  title: "Handoverism: The Handover Nobody Decides",
   description: "Handoverism was coined in an AI safety debate about giving power to aligned AIs. I can't settle 2040. I can show how a team already hands work over without ever deciding to, one comfort at a time. And the four tests I use to keep delegation from turning into a handover.",
   html: `<div class="post-tldr"><p><strong>TL;DR</strong> Handoverism is a position that surfaced this autumn among AI safety writers: human interests might be better served if aligned AIs held the controls. Its critics draw the line where delegation can no longer be undone. The whole debate is about a superintelligence that does not exist yet. The mechanism it describes already exists, at a much smaller scale. A team never hands anything over in one go. It stops reading, then stops understanding, then forgets how to do the work. I delegate a great deal to agents. To keep it delegation, I hold myself to four tests. Someone decided it. The scope is written down. We can take it back. A name answers for it.</p></div>
 <hr>
@@ -24,7 +24,7 @@ const englishContent: PostContent = {
 <p>In between, <abbr title="Reed Albergotti: technology editor at Semafor">Reed Albergotti</abbr> poured cold water on the whole thing in <abbr title="Semafor: American news outlet founded in 2022">Semafor</abbr>: "There's no evidence we're on the verge of a handover or anything remotely like it." On timing, he is right.</p>
 <p>That leaves one number. A blog attributes to <abbr title="Ruxandra Teslo: geneticist and essayist">Ruxandra Teslo</abbr> an estimate that 30 to 40 % of AI safety researchers outside the labs hold some version of the view. The method is unknown, and I could not read her essay. Forget the percentage.</p>
 
-<h2>Nobody will sign the handover</h2>
+<h2>The handover nobody decides</h2>
 <p>One idea in this debate stopped me more than the five visions did. A French blog, syskb, calls it the "creeping handover": power transferred one convenience at a time, with no single decision anyone can point to.</p>
 <p>For a civilization, that is a hypothesis. For a software team, it is a mechanism I can watch at work.</p>
 <p>I delegate a lot. On my team, code review is overwhelmingly agents reviewing agents. I no longer read diffs line by line. I am not nostalgic for the old job.</p>
@@ -156,7 +156,7 @@ const englishContent: PostContent = {
 <p><strong>The scope is written down.</strong> On my project, 67 architecture decisions are on record, and every agent reads them before a structural change. What they mostly carry is the <em>reason</em> behind each rule. A written reason is what lets you argue with the rule later. Without it, you are just obeying the tool.</p>
 <p><strong>We can take it back.</strong> This is the treacherous one. On paper, everything stays revocable: you can always switch the agent off. In practice, if nobody can do the work anymore, switching it off achieves nothing.</p>
 <blockquote><p>A delegation you can no longer undo is a handover that has not noticed yet.</p></blockquote>
-<p><strong>A name answers for it.</strong> "The AI got it wrong" is the sentence that gives everything else away. A tool does not sign. Once nobody can explain a deliverable in two minutes, nobody can really sign it.</p>
+<p><strong>A name answers for it.</strong> "The AI got it wrong" is the sentence that gives everything else away. A tool answers for nothing. Once nobody can explain a deliverable in two minutes, nobody can really answer for it.</p>
 
 <h2>What I keep in human hands</h2>
 <p>On my project, one perimeter, and only one, is deliberately reserved for people. It is the surface reachable from outside the hospital's information system: the entry secret and destructive deletes. Review by someone other than the author is mandatory there.</p>
@@ -174,7 +174,7 @@ const englishContent: PostContent = {
 <h2>What still belongs to humans</h2>
 <p>Deciding what gets delegated, and saying so out loud.</p>
 <p>Keeping someone who can still do the work, so that taking it back stays possible.</p>
-<p>Signing. A deliverable commits somebody, and that somebody cannot be a model.</p>
+<p>Answering for what we ship. A deliverable commits somebody, and that somebody cannot be a model.</p>
 <p>Disagreeing with the machine, and occasionally being right to.</p>
 <p>Teaching newcomers the job, including the parts they will go on to delegate.</p>
 <p>None of this justifies smaller teams. Cutting people because agents do the work removes the only capacity you have to take it back.</p>
@@ -182,12 +182,12 @@ const englishContent: PostContent = {
 <h2>What to do Monday morning</h2>
 <ol>
 <li><strong>List what your team delegated this week.</strong> What was actually delegated, not what you planned.</li>
-<li><strong>Run every line through the four tests.</strong> Decided, written, reversible, signed. Failing a single test makes it a handover.</li>
+<li><strong>Run every line through the four tests.</strong> Decided, written, reversible, owned. Failing a single test makes it a handover.</li>
 <li><strong>Write down your human perimeter.</strong> Five lines at most: what no agent merges alone, and why.</li>
 <li><strong>Run a take-back drill.</strong> Once per sprint, someone redoes a delegated task by hand. If nobody manages it, you know where you stand.</li>
 <li><strong>Ban "the AI did it".</strong> Every deliverable carries the name of someone who can explain it in two minutes.</li>
 </ol>
-<p><strong>Read the rest of the series:</strong> <a target="_blank" rel="noopener noreferrer" href="/en/posts/quality-is-executed">Quality Isn't Read. It's Executed.</a> — the system that replaced reading diffs, and its one human perimeter. <a target="_blank" rel="noopener noreferrer" href="/en/posts/doctrine-as-code">Doctrine Compounds. Models Don't.</a> — why the reason behind a rule has to be written down. <a target="_blank" rel="noopener noreferrer" href="/en/posts/po-is-dead-judgment-is-not">The Backlog Was Never the Job</a> — who signs when the rule and the judgement disagree. <a target="_blank" rel="noopener noreferrer" href="/en/posts/agentic-ai-addiction">One More Prompt</a> — why my own sense of speed is not evidence. <a target="_blank" rel="noopener noreferrer" href="/en/posts/software-factory">Software Factory: Where the Word Comes From, and What We Do With It</a> — the whole line, and what stays human on it.</p>
+<p><strong>Read the rest of the series:</strong> <a target="_blank" rel="noopener noreferrer" href="/en/posts/quality-is-executed">Quality Isn't Read. It's Executed.</a> — the system that replaced reading diffs, and its one human perimeter. <a target="_blank" rel="noopener noreferrer" href="/en/posts/doctrine-as-code">Doctrine Compounds. Models Don't.</a> — why the reason behind a rule has to be written down. <a target="_blank" rel="noopener noreferrer" href="/en/posts/po-is-dead-judgment-is-not">The Backlog Was Never the Job</a> — who decides when the rule and the judgement disagree. <a target="_blank" rel="noopener noreferrer" href="/en/posts/agentic-ai-addiction">One More Prompt</a> — why my own sense of speed is not evidence. <a target="_blank" rel="noopener noreferrer" href="/en/posts/software-factory">Software Factory: Where the Word Comes From, and What We Do With It</a> — the whole line, and what stays human on it.</p>
 <hr>
 <h2>Sources</h2>
 <ul>
@@ -203,7 +203,7 @@ const englishContent: PostContent = {
 }
 
 const frenchContent: PostContent = {
-  title: "Handoverisme : personne ne signera la passation",
+  title: "Handoverisme : la passation que personne ne décide",
   description: "Le handoverisme vient d'un débat de chercheurs en sûreté de l'IA : remettre le pouvoir à des IA alignées. Je ne sais pas trancher 2040. Je vois en revanche comment une équipe remet déjà son travail sans jamais le décider, une facilité après l'autre, et les quatre tests qui gardent une délégation du bon côté.",
   html: `<div class="post-tldr"><p><strong>TL;DR</strong> Le <abbr title="Handoverisme : de l'anglais handover, la passation. Position selon laquelle confier les commandes à des IA alignées pourrait servir les intérêts humains.">handoverisme</abbr> est une position née cet automne chez des auteurs de la <abbr title="Sûreté de l'IA (AI safety) : le champ de recherche qui cherche à empêcher les systèmes d'IA de causer des dommages">sûreté de l'IA</abbr> : nos intérêts seraient peut-être mieux servis par des IA <abbr title="IA alignée : IA dont les objectifs correspondent réellement à ceux que les humains lui ont fixés">alignées</abbr> aux commandes. Ses contradicteurs tracent la limite là où la délégation devient irrévocable. Ce débat porte sur une <abbr title="Superintelligence : IA hypothétique qui dépasserait les humains dans presque tous les domaines">superintelligence</abbr> qui n'existe pas. Le mécanisme qu'il décrit, lui, existe déjà en miniature. Dans une équipe, rien n'est remis d'un coup : on cesse de relire, puis de comprendre, puis de savoir refaire. Je délègue énormément aux <abbr title="Agents : IA qui mènent une tâche de bout en bout, par exemple écrire du code puis lancer les tests, au lieu de seulement répondre à une question">agents</abbr>. Pour que cela reste une délégation, je m'impose quatre tests. Quelqu'un l'a décidé. Le périmètre est écrit. On sait reprendre la main. Un nom répond.</p></div>
 <hr>
@@ -220,7 +220,7 @@ const frenchContent: PostContent = {
 <p>Entre-temps, <abbr title="Reed Albergotti : rédacteur technologie chez Semafor">Reed Albergotti</abbr> a douché l'enthousiasme dans <abbr title="Semafor : média d'information américain fondé en 2022">Semafor</abbr>. Rien n'indique, écrit-il, que nous soyons à la veille d'une telle passation. Sur le calendrier, il a raison.</p>
 <p>Reste un chiffre. Un blog attribue à <abbr title="Ruxandra Teslo : généticienne et essayiste">Ruxandra Teslo</abbr> une estimation : 30 à 40 % des chercheurs en sûreté hors des laboratoires défendraient une variante de la position. La méthode est inconnue, et je n'ai pas pu lire son essai. Oubliez le pourcentage.</p>
 
-<h2>Personne ne signera la passation</h2>
+<h2>La passation que personne ne décide</h2>
 <p>Une idée de ce débat m'a davantage retenu que les cinq visions. Un blog français, syskb, parle de « passation rampante » : un pouvoir transféré une facilité après l'autre, sans qu'aucune décision précise puisse être désignée.</p>
 <p>À l'échelle d'une civilisation, c'est une hypothèse. À l'échelle d'une équipe logicielle, c'est un mécanisme que je vois à l'œuvre.</p>
 <p>Je délègue beaucoup. Chez nous, la <abbr title="Revue de code : relecture d'une modification par quelqu'un d'autre que son auteur, avant de l'intégrer">revue de code</abbr> est très majoritairement faite par des agents qui relisent des agents. Je ne relis plus les modifications ligne à ligne. Je n'ai aucune nostalgie du métier d'avant.</p>
@@ -352,7 +352,7 @@ const frenchContent: PostContent = {
 <p><strong>Le périmètre est écrit.</strong> Sur mon projet, 67 <abbr title="Décisions d'architecture (ADR, Architecture Decision Records) : fiches courtes qui consignent un choix technique, son contexte et sa raison">décisions d'architecture</abbr> sont consignées, et chaque agent les lit avant un changement structurant. Elles consignent surtout la <em>raison</em> de chaque règle. Une raison écrite permet de rediscuter la règle plus tard. Sans elle, on obéit à l'outil.</p>
 <p><strong>On sait reprendre la main.</strong> C'est le test le plus traître. En théorie, tout reste révocable : on peut toujours couper l'agent. En pratique, si plus personne ne sait faire le travail, couper l'agent ne sert à rien.</p>
 <blockquote><p>Une délégation qu'on ne sait plus reprendre est une remise qui s'ignore.</p></blockquote>
-<p><strong>Un nom répond.</strong> La phrase « c'est l'IA qui s'est trompée » trahit tout le reste. Un outil ne signe pas. Quand plus personne ne peut expliquer un livrable en deux minutes, plus personne ne peut vraiment le signer.</p>
+<p><strong>Un nom répond.</strong> La phrase « c'est l'IA qui s'est trompée » trahit tout le reste. Un outil ne répond de rien. Quand plus personne ne peut expliquer un livrable en deux minutes, plus personne ne peut vraiment en répondre.</p>
 
 <h2>Ce que je garde à la main</h2>
 <p>Sur mon projet, un seul périmètre est volontairement réservé aux humains. C'est la <abbr title="Surface exposée : tout ce qu'on peut atteindre depuis l'extérieur, donc tout ce qu'un attaquant peut viser">surface joignable</abbr> depuis l'extérieur du <abbr title="Système d'information hospitalier : l'ensemble des logiciels et des données d'un hôpital">système d'information hospitalier</abbr> : <abbr title="Secrets d'entrée : clés, jetons et identifiants qui protègent les points d'accès au système">secrets d'entrée</abbr>, <abbr title="Suppression destructive : effacement de données sans retour possible">suppressions destructives</abbr>. Une revue par quelqu'un d'autre que l'auteur y est obligatoire.</p>
@@ -370,7 +370,7 @@ const frenchContent: PostContent = {
 <h2>Ce qui reste aux humains</h2>
 <p>Décider de ce qu'on confie, et le dire à voix haute.</p>
 <p>Garder quelqu'un qui sait faire le travail, pour que la reprise reste possible.</p>
-<p>Signer. Un livrable engage quelqu'un, et ce quelqu'un ne peut pas être un modèle.</p>
+<p>Répondre de ce qu'on livre. Un livrable engage quelqu'un, et ce quelqu'un ne peut pas être un modèle.</p>
 <p>Contredire la machine, et parfois avoir raison.</p>
 <p>Transmettre le métier aux nouveaux, y compris les tâches qu'ils délégueront ensuite.</p>
 <p>Rien de tout cela ne justifie de réduire les équipes. Supprimer des postes parce que les agents font le travail, c'est perdre la seule capacité de reprise.</p>
@@ -378,12 +378,12 @@ const frenchContent: PostContent = {
 <h2>Quoi faire lundi matin</h2>
 <ol>
 <li><strong>Listez ce que votre équipe a délégué cette semaine.</strong> Ce qui a été délégué dans les faits, pas ce que vous aviez prévu.</li>
-<li><strong>Passez chaque ligne aux quatre tests.</strong> Décidé, écrit, réversible, signé. Un seul test raté suffit à la classer en remise.</li>
+<li><strong>Passez chaque ligne aux quatre tests.</strong> Décidé, écrit, réversible, assumé. Un seul test raté suffit à la classer en remise.</li>
 <li><strong>Écrivez votre périmètre humain.</strong> Cinq lignes au plus : ce qu'aucun agent ne fusionne seul, et pourquoi.</li>
 <li><strong>Faites un exercice de reprise.</strong> Une fois par itération, quelqu'un refait à la main une tâche déléguée. Si personne n'y arrive, vous savez où vous en êtes.</li>
 <li><strong>Bannissez « c'est l'IA ».</strong> Chaque livrable porte le nom d'une personne capable de l'expliquer en deux minutes.</li>
 </ol>
-<p><strong>Lire la suite de la série :</strong> <a target="_blank" rel="noopener noreferrer" href="/posts/quality-is-executed">La qualité ne se relit pas. Elle s'exécute.</a> — le système qui remplace la relecture, et son unique périmètre humain. <a target="_blank" rel="noopener noreferrer" href="/posts/doctrine-as-code">La doctrine capitalise. Pas les modèles.</a> — pourquoi la raison d'une règle doit être écrite. <a target="_blank" rel="noopener noreferrer" href="/posts/po-is-dead-judgment-is-not">Le backlog n'a jamais été le métier</a> — qui signe quand la règle et le jugement divergent. <a target="_blank" rel="noopener noreferrer" href="/posts/agentic-ai-addiction">Encore un prompt</a> — pourquoi mon propre ressenti de vitesse n'est pas une preuve. <a target="_blank" rel="noopener noreferrer" href="/posts/software-factory">Software factory : d'où vient le mot, et ce que nous en faisons</a> — la chaîne entière, et ce qui y reste humain.</p>
+<p><strong>Lire la suite de la série :</strong> <a target="_blank" rel="noopener noreferrer" href="/posts/quality-is-executed">La qualité ne se relit pas. Elle s'exécute.</a> — le système qui remplace la relecture, et son unique périmètre humain. <a target="_blank" rel="noopener noreferrer" href="/posts/doctrine-as-code">La doctrine capitalise. Pas les modèles.</a> — pourquoi la raison d'une règle doit être écrite. <a target="_blank" rel="noopener noreferrer" href="/posts/po-is-dead-judgment-is-not">Le backlog n'a jamais été le métier</a> — qui tranche quand la règle et le jugement divergent. <a target="_blank" rel="noopener noreferrer" href="/posts/agentic-ai-addiction">Encore un prompt</a> — pourquoi mon propre ressenti de vitesse n'est pas une preuve. <a target="_blank" rel="noopener noreferrer" href="/posts/software-factory">Software factory : d'où vient le mot, et ce que nous en faisons</a> — la chaîne entière, et ce qui y reste humain.</p>
 <hr>
 <h2>Sources</h2>
 <ul>
