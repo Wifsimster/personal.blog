@@ -1,5 +1,5 @@
 ---
-import { estimateReadingTime, formatDate, type Post } from '@/lib/posts'
+import { estimateReadingTime, formatDateShort, type Post } from '@/lib/posts'
 import { excerpt } from '@/lib/listing'
 import { langPrefix, t } from '@/lib/i18n'
 import type { Language } from '@/types/i18n'
@@ -7,9 +7,10 @@ import type { Language } from '@/types/i18n'
 export interface Props {
   post: Post
   lang: Language
+  showYear?: boolean
 }
 
-const { post, lang } = Astro.props
+const { post, lang, showYear = false } = Astro.props
 const summary = excerpt(post)
 ---
 <article
@@ -18,29 +19,22 @@ const summary = excerpt(post)
   data-tags={(post.tags || []).join('|')}
   data-title={post.title.toLowerCase()}
   data-description={(post.description || '').toLowerCase()}
-  class="bg-white/70 dark:bg-zinc-800/60 backdrop-blur-sm rounded-lg shadow-sm hover:shadow-md border border-gray-200/80 dark:border-zinc-700/80 hover:border-primary-300/70 dark:hover:border-primary-600/50 transition-[box-shadow,border-color]"
+  class="border-b border-gray-200 dark:border-zinc-800"
 >
-  <a href={`${langPrefix(lang)}/posts/${post.slug}`} class="block p-5 sm:p-6 rounded-lg focus-ring">
-    <h2 class="text-xl sm:text-2xl font-bold text-gray-900 dark:text-zinc-100 mb-2 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
-      {post.title}
-    </h2>
-    <div class="flex items-center gap-3 text-sm text-gray-500 dark:text-zinc-400 mb-3">
+  <a href={`${langPrefix(lang)}/posts/${post.slug}`} class="group block py-6 rounded focus-ring">
+    <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-2 text-xs font-semibold uppercase tracking-[0.13em] text-gray-500 dark:text-zinc-400">
       {post.draft && (
-        <span class="text-xs font-semibold uppercase tracking-wide px-2 py-0.5 rounded-full border border-amber-300 dark:border-amber-700/60 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300">
+        <span class="px-2 py-0.5 rounded-full border border-amber-300 dark:border-amber-700/60 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300">
           {t(lang, 'post.draft.badge')}
         </span>
       )}
-      <time datetime={post.date}>{formatDate(post.date, lang)}</time>
-      <span class="text-gray-300 dark:text-zinc-600">|</span>
-      <span>{t(lang, 'post.readingTime', { min: String(estimateReadingTime(post.html, lang)) })}</span>
+      <time datetime={post.date} class="text-primary-600 dark:text-primary-400">{formatDateShort(post.date, lang, showYear)}</time>
+      <span aria-hidden="true">·</span>
+      <span>{t(lang, 'post.readingTimeShort', { min: String(estimateReadingTime(post.html, lang)) })}</span>
     </div>
-    {summary && <p class="text-gray-700 dark:text-zinc-300 mb-4 line-clamp-2">{summary}</p>}
-    {post.tags && post.tags.length > 0 && (
-      <div class="flex flex-wrap gap-2">
-        {post.tags.map((tag) => (
-          <span class="text-xs px-2 py-1 bg-gray-100 dark:bg-zinc-800 text-gray-600 dark:text-zinc-400 rounded-full">{tag}</span>
-        ))}
-      </div>
-    )}
+    <h2 class="font-serif text-2xl leading-tight font-bold tracking-tight text-gray-900 dark:text-zinc-100 mb-2 group-hover:text-primary-600 dark:group-hover:text-primary-400 transition-colors">
+      {post.title}
+    </h2>
+    {summary && <p class="text-gray-600 dark:text-zinc-400 leading-relaxed line-clamp-2">{summary}</p>}
   </a>
 </article>

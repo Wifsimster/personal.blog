@@ -25,11 +25,11 @@ const alternates = alternatesFor(pathWithoutLang)
   alternates={alternates}
 >
   <div>
-    <section class="mb-4">
-      <h1 class="text-5xl font-bold text-gray-900 dark:text-zinc-100 mb-4">
+    <section class="mb-6">
+      <h1 class="font-serif text-3xl font-bold tracking-tight text-gray-900 dark:text-zinc-100 mb-1">
         {t(lang, 'tags.title')}: {tag}
       </h1>
-      <p class="text-lg text-gray-700 dark:text-zinc-300 mb-4 leading-relaxed">
+      <p class="text-gray-600 dark:text-zinc-400">
         {t(lang, count === 1 ? 'home.postsCount' : 'home.postsCountPlural', { count: String(count) })}
       </p>
     </section>

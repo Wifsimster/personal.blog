@@ -15,7 +15,7 @@ const navItems = [
   { path: homePath(lang), label: t(lang, 'nav.home') },
   { path: `${langPrefix(lang)}/archives`, label: t(lang, 'nav.archives') }
 ]
-const roundButton = 'w-8 h-8 rounded-full bg-gray-200 dark:bg-zinc-700 hover:bg-gray-300 dark:hover:bg-zinc-600 transition-colors flex items-center justify-center focus-ring'
+const roundButton = 'w-10 h-10 rounded-full hover:bg-gray-100 dark:hover:bg-zinc-800 transition-colors flex items-center justify-center focus-ring'
 ---
 <header
   data-site-header
@@ -23,14 +23,14 @@ const roundButton = 'w-8 h-8 rounded-full bg-gray-200 dark:bg-zinc-700 hover:bg-
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6">
     <div class="flex items-center justify-between h-14">
-      <a href={homePath(lang)} class="text-lg font-bold text-gray-900 dark:text-zinc-100 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
-        Wifsimster Blog
+      <a href={homePath(lang)} class="font-serif text-2xl font-bold tracking-tight text-gray-900 dark:text-zinc-100 hover:text-primary-600 dark:hover:text-primary-400 transition-colors">
+        Damien
       </a>
-      <div class="flex items-center gap-3">
-        <LanguageSwitch lang={lang} path={path} id="header" />
+      <div class="flex items-center -mr-2">
+        <LanguageSwitch lang={lang} path={path} />
         <ThemeToggle lang={lang} />
         <button type="button" data-menu-toggle class={roundButton} aria-label="Toggle menu" aria-expanded="false">
-          <i class="pi pi-bars text-sm text-gray-700 dark:text-zinc-300"></i>
+          <i class="pi pi-bars text-base text-gray-700 dark:text-zinc-300"></i>
         </button>
       </div>
     </div>

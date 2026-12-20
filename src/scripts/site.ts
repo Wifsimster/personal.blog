@@ -53,7 +53,7 @@ function initHeader(): void {
     menuOpen = open
     menu.hidden = !open
     toggle.setAttribute('aria-expanded', String(open))
-    icon.className = `${open ? 'pi pi-times' : 'pi pi-bars'} text-sm text-gray-700 dark:text-zinc-300`
+    icon.className = `${open ? 'pi pi-times' : 'pi pi-bars'} text-base text-gray-700 dark:text-zinc-300`
     if (open) setHidden(false)
   }
 

@@ -58,7 +58,7 @@ export function initListing(): void {
     for (const group of groups) {
       const visibleCards = group.querySelectorAll('[data-post-card]:not([hidden])').length
       group.hidden = visibleCards === 0
-      group.querySelector('[data-year-count]')!.textContent = `(${visibleCards})`
+      group.querySelector('[data-year-count]')!.textContent = (visibleCards === 1 ? root!.dataset.countOne! : root!.dataset.countMany!).replace('{count}', String(visibleCards))
     }
     results.hidden = shown === 0
     empty.hidden = shown > 0
@@ -72,7 +72,7 @@ export function initListing(): void {
     clearFilters.hidden = input.value.trim() === '' && selectedTag === null
 
     for (const button of tagButtons) {
-      const active = button.dataset.tagFilter === selectedTag
+      const active = (button.dataset.tagFilter || null) === selectedTag
       button.classList.remove(...(active ? pillIdle : pillActive))
       button.classList.add(...(active ? pillActive : pillIdle))
       button.setAttribute('aria-pressed', String(active))

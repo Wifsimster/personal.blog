@@ -46,14 +46,9 @@ const ogImage = `${SITE_URL}/images/og/default.png`
   }}
 >
   <div>
-    <section class="mb-4">
-      <h1 class="text-5xl font-bold text-gray-900 dark:text-zinc-100 mb-4">
-        {t(lang, 'home.introTitle')}
-      </h1>
-      <p class="text-lg text-gray-700 dark:text-zinc-300 mb-4 leading-relaxed">
-        {t(lang, 'home.introText')}
-      </p>
-    </section>
+    <h1 class="font-serif italic font-normal text-xl leading-relaxed text-gray-700 dark:text-zinc-300 mb-6">
+      {t(lang, 'home.introText')}
+    </h1>
 
     <PostListing lang={lang} posts={getAllPosts(lang)} />
   </div>
