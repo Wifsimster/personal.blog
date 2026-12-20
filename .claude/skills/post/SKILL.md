@@ -108,6 +108,10 @@ blockquote / description, the "what still belongs to humans" beat, `<abbr>` on
 every acronym at first use per language — those are still yours to verify by
 reading, in both languages.
 
+Then run the `editorial-pass` skill (`.claude/skills/editorial-pass/SKILL.md`)
+on both locales: anti-slop, French anglicisms, `<abbr>` definitions, fact
+check against primary sources. The author applies it on every review.
+
 `npm run lint` and `npm run typecheck` are fast; `npm run build` is the other
 gate and it is slower (image optimization + Astro + OG + RSS + sitemap).
 Run it once before opening the PR, not per edit.
