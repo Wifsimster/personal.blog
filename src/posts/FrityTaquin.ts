@@ -3,8 +3,7 @@ import type { PostMetadata, PostContent } from '@/lib/posts'
 export const metadata: PostMetadata = {
   slug: 'frity-taquin',
   date: '2026-12-24',
-  tags: ['Games', 'AI'],
-  draft: true
+  tags: ['Games', 'AI']
 }
 
 const englishContent: PostContent = {
