@@ -1,6 +1,8 @@
+import { isHolidaySeason } from '@/lib/season'
 import { throttle } from '@/scripts/throttle'
 
 const STORAGE_KEY = 'vueuse-color-scheme'
+const SNOW_KEY = 'holiday-snow'
 
 function initThemeToggle(): void {
   const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]'))
@@ -134,7 +136,50 @@ function initSpotlight(): void {
   window.addEventListener('blur', leave)
 }
 
+function initSnow(): void {
+  if (!isHolidaySeason(new Date())) return
+  const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-snow-toggle]'))
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+  let stored: string | null = null
+  try {
+    stored = localStorage.getItem(SNOW_KEY)
+  } catch {
+  }
+  let enabled = false
+  let stop: (() => void) | null = null
+
+  const apply = async (next: boolean) => {
+    enabled = next
+    for (const button of buttons) button.setAttribute('aria-pressed', String(next))
+    if (!next) {
+      stop?.()
+      stop = null
+      return
+    }
+    const { startSnow } = await import('@/scripts/snow')
+    if (enabled && !stop) stop = startSnow()
+  }
+
+  for (const button of buttons) {
+    button.hidden = false
+    button.addEventListener('click', () => {
+      stored = enabled ? 'off' : 'on'
+      try {
+        localStorage.setItem(SNOW_KEY, stored)
+      } catch {
+      }
+      void apply(!enabled)
+    })
+  }
+
+  reducedMotion.addEventListener('change', () => {
+    if (!stored) void apply(!reducedMotion.matches)
+  })
+  void apply(stored ? stored === 'on' : !reducedMotion.matches)
+}
+
 initThemeToggle()
+initSnow()
 initHeader()
 initSearchShortcuts()
 initSpotlight()
