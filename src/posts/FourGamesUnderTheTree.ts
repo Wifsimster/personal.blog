@@ -54,7 +54,7 @@ const englishContent: PostContent = {
 <figure class="game-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/visuals/four-games/petit-peuple-marche-still.webp"><img src="/visuals/four-games/petit-peuple-marche.webp" alt="Five villagers walk through the snow and leave footprints" width="800" height="304" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"></picture><figcaption class="text-gray-500 dark:text-zinc-400">Everyone walks their own way, and the snow remembers.</figcaption></figure>
 <p><a href="https://github.com/Wifsimster/petit-peuple" target="_blank" rel="noopener noreferrer">See Petit Peuple on GitHub</a></p>
 <h2>Before you unwrap them</h2>
-<p>All four install on Windows. Only Hexaeon speaks English; the others are in French for now. None is <abbr title="Code signing: a paid certificate that lets Windows recognise a program's publisher">signed</abbr>, so Windows asks you to confirm the first launch. They are young, and you will probably meet a bug or two.</p>
+<p>All four install on Windows. Only Hexaeon speaks English; the others are in French for now. They are young, and you will probably meet a bug or two.</p>
 <p>AI writes the code fast. It has no idea whether a game is fun. That still takes someone on a sofa with a controller.</p>
 <p><strong>Happy holidays, and enjoy your AI!</strong></p>`
 }
@@ -106,7 +106,7 @@ const frenchContent: PostContent = {
 <figure class="game-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/visuals/four-games/petit-peuple-marche-still.webp"><img src="/visuals/four-games/petit-peuple-marche.webp" alt="Cinq habitants marchent dans la neige et y laissent leurs traces" width="800" height="304" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"></picture><figcaption class="text-gray-500 dark:text-zinc-400">Chacun a sa démarche, et la neige garde les traces.</figcaption></figure>
 <p><a href="https://github.com/Wifsimster/petit-peuple" target="_blank" rel="noopener noreferrer">Découvrir Petit Peuple sur GitHub</a></p>
 <h2>Avant de déballer</h2>
-<p>Les quatre s'installent sous Windows. Ils ne sont pas <abbr title="Signature : certificat payant qui permet à Windows de reconnaître l'éditeur d'un programme">signés</abbr>, donc Windows demande une confirmation au premier lancement. Ils sont jeunes, et vous croiserez sûrement un bug ou deux.</p>
+<p>Les quatre s'installent sous Windows. Ils sont jeunes, et vous croiserez sûrement un bug ou deux.</p>
 <p>L'IA écrit le code très vite. Elle ne sait pas si un jeu est amusant. Pour ça, il faut encore quelqu'un sur le canapé, une manette à la main.</p>
 <p><strong>Bonnes fêtes, et profitez bien de l'IA !</strong></p>`
 }
