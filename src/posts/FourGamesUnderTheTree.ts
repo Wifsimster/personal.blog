@@ -9,7 +9,8 @@ export const metadata: PostMetadata = {
 const englishContent: PostContent = {
   title: "Four Games Under the Tree",
   description: "New Claude models, half-rate usage, a fresh weekly counter. Here is what I built with that: Filou, Sacripants!, Hexaeon and Petit Peuple, in pictures.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude comes with two new models, half-rate usage and a weekly reset. I put it to use on four games: a fox who teaches reading, a village to turn upside down, an island to conquer and a tiny people to care for. All of them are free, and the code is public.</p></div>
+  html: `<figure class="game-shot"><img src="/visuals/four-games/quatre-jeux.webp" alt="The worlds of Filou, Petit Peuple, Sacripants and Hexaeon blended into one picture, under falling snow" width="1280" height="668" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">Four worlds, one snowfall.</figcaption></figure>
+<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude comes with two new models, half-rate usage and a weekly reset. I put it to use on four games: a fox who teaches reading, a village to turn upside down, an island to conquer and a tiny people to care for. All of them are free, and the code is public.</p></div>
 <hr>
 <p>Santa brought computing time this year.</p>
 <h2>Three presents at once</h2>
@@ -114,7 +115,8 @@ const englishContent: PostContent = {
 const frenchContent: PostContent = {
   title: "Quatre jeux sous le sapin",
   description: "De nouveaux modèles Claude, un compteur qui ralentit, une semaine remise à neuf. Voici ce qui est sorti de mon atelier : Filou, Sacripants !, Hexaeon et Petit Peuple, en images.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude arrive avec deux nouveaux modèles, un usage décompté à moitié et une remise à zéro de la semaine. J'en ai profité pour fabriquer quatre jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir et un petit peuple à choyer. Ils sont tous gratuits, et leur code est public.</p></div>
+  html: `<figure class="game-shot"><img src="/visuals/four-games/quatre-jeux.webp" alt="Les mondes de Filou, Petit Peuple, Sacripants et Hexaeon fondus en une seule image, sous la neige" width="1280" height="668" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">Quatre mondes, une seule neige.</figcaption></figure>
+<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude arrive avec deux nouveaux modèles, un usage décompté à moitié et une remise à zéro de la semaine. J'en ai profité pour fabriquer quatre jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir et un petit peuple à choyer. Ils sont tous gratuits, et leur code est public.</p></div>
 <hr>
 <p>Cette année, le père Noël a livré des heures de calcul.</p>
 <h2>Trois cadeaux d'un coup</h2>
