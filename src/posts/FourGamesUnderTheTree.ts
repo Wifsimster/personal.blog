@@ -9,17 +9,18 @@ export const metadata: PostMetadata = {
 
 const englishContent: PostContent = {
   title: "Four Games Under the Tree",
-  description: "Claude usage counts half over Christmas week. Here is what came out of mine: Filou, Sacripants!, Hexaeon and Petit Peuple, in pictures.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude is counting usage at half rate into early January. I spent the difference on games: a fox who teaches reading, a village to turn upside down, an island to conquer. Plus a tiny people, slightly older, who have grown a lot since. All of them are free, and the code is public.</p></div>
+  description: "New Claude models, half-rate usage, a fresh weekly counter. Here is what I built with that: Filou, Sacripants!, Hexaeon and Petit Peuple, in pictures.",
+  html: `<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude comes with two new models, half-rate usage and a weekly reset. I spent it all on games: a fox who teaches reading, a village to turn upside down, an island to conquer. Plus a tiny people, slightly older, who have grown a lot since. All of them are free, and the code is public.</p></div>
 <hr>
 <p>Santa brought computing time this year.</p>
-<h2>The present</h2>
-<p>For a few days now, <abbr title="Anthropic: the American company that develops the Claude assistant">Anthropic</abbr> has been counting half of whatever you do with <abbr title="Claude: Anthropic's artificial intelligence assistant, which also writes code">Claude</abbr> on most paid plans. The usage bar fills at half speed. There is nothing to switch on.</p>
+<h2>Three presents at once</h2>
+<p>Right before Christmas, <abbr title="Anthropic: the American company that develops the Claude assistant">Anthropic</abbr> spoiled <abbr title="Claude: Anthropic's artificial intelligence assistant, which also writes code">Claude</abbr> subscribers.</p>
 <ul>
-<li><strong>Half-rate usage</strong> runs through the holidays, into the first days of January.</li>
-<li><strong>The reset</strong> is a separate, one-time bonus. It clears both the five-hour and the weekly counters. It also expires much sooner: <strong>on Christmas morning</strong>, French time.</li>
+<li><strong>Opus 5.6 and Sonnet 5.6</strong>, two new <abbr title="Model: the trained program that produces the assistant's answers. Opus is the more powerful of the two, Sonnet the cheaper one">models</abbr> at the same price as the last ones. <a href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Anthropic says</a> Opus improves most on simulations, web interfaces and 3D models. Handy, when you want to make games.</li>
+<li><strong>Half-rate usage</strong>, into the first days of January. The usage bar fills at half speed on most paid plans. There is nothing to switch on.</li>
+<li><strong>A weekly reset</strong>, yours to trigger, once. It clears the weekly counter and the five-hour one. It expires <strong>on Christmas morning</strong>, French time.</li>
 </ul>
-<p>You will find the button in Settings, under Usage. It is only for plans that started before the offer. Exact times and the rest of the small print are on <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">the official page</a>.</p>
+<p>The reset button is in Settings, under Usage. It is only for plans that started before the offer. Exact times and the rest of the small print are on <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">the official page</a>.</p>
 <blockquote>Slow the meter down, and a silly idea starts to look sensible.</blockquote>
 <h2>What I did with it</h2>
 <p>Games! Three of them began as an empty <abbr title="Repository: the online space that holds a project's code and its history">repository</abbr>. Each had something to download in under a day.</p>
@@ -111,17 +112,18 @@ const englishContent: PostContent = {
 
 const frenchContent: PostContent = {
   title: "Quatre jeux sous le sapin",
-  description: "La semaine de Noël, l'usage de Claude compte pour moitié. Voici ce qui est sorti de mon atelier : Filou, Sacripants !, Hexaeon et Petit Peuple, en images.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude décompte deux fois moins d'usage jusqu'à début janvier. J'en ai profité pour fabriquer des jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir. Et un petit peuple, un peu plus ancien, qui a bien grandi. Ils sont tous gratuits, et leur code est public.</p></div>
+  description: "De nouveaux modèles Claude, un compteur qui ralentit, une semaine remise à neuf. Voici ce qui est sorti de mon atelier : Filou, Sacripants !, Hexaeon et Petit Peuple, en images.",
+  html: `<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude arrive avec deux nouveaux modèles, un usage décompté à moitié et une remise à zéro de la semaine. J'en ai profité pour fabriquer des jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir. Et un petit peuple, un peu plus ancien, qui a bien grandi. Ils sont tous gratuits, et leur code est public.</p></div>
 <hr>
 <p>Cette année, le père Noël a livré des heures de calcul.</p>
-<h2>Le cadeau</h2>
-<p>Depuis quelques jours, <abbr title="Anthropic : l'entreprise américaine qui développe l'assistant Claude">Anthropic</abbr> compte à moitié tout ce qu'on fait avec <abbr title="Claude : l'assistant d'intelligence artificielle d'Anthropic, qui sait aussi écrire du code">Claude</abbr> sur la plupart des abonnements payants. La jauge se remplit deux fois moins vite. Il n'y a rien à activer.</p>
+<h2>Trois cadeaux d'un coup</h2>
+<p>Juste avant Noël, <abbr title="Anthropic : l'entreprise américaine qui développe l'assistant Claude">Anthropic</abbr> a gâté les abonnés de <abbr title="Claude : l'assistant d'intelligence artificielle d'Anthropic, qui sait aussi écrire du code">Claude</abbr>.</p>
 <ul>
-<li><strong>L'usage compté à moitié</strong> dure toutes les fêtes, jusqu'aux premiers jours de janvier.</li>
-<li><strong>La remise à zéro</strong> est un bonus à part, à utiliser une seule fois. Elle vide les compteurs de cinq heures et de la semaine. Elle expire bien plus tôt : <strong>au matin de Noël</strong>, heure française.</li>
+<li><strong>Opus 5.6 et Sonnet 5.6</strong>, deux nouveaux <abbr title="Modèle : le programme entraîné qui produit les réponses de l'assistant. Opus est le plus puissant des deux, Sonnet le plus économique">modèles</abbr>, au même tarif que les précédents. <a href="https://www.anthropic.com/news/claude-opus-5-6" target="_blank" rel="noopener noreferrer">Selon Anthropic</a>, Opus progresse surtout en simulations, en interfaces web et en modèles 3D. Pour fabriquer des jeux, ça tombe bien.</li>
+<li><strong>L'usage compté à moitié</strong>, jusqu'aux premiers jours de janvier. La jauge se remplit deux fois moins vite sur la plupart des abonnements payants. Il n'y a rien à activer.</li>
+<li><strong>La remise à zéro de la semaine</strong>, à déclencher soi-même, une seule fois. Elle vide le compteur hebdomadaire et celui des cinq heures. Elle expire <strong>au matin de Noël</strong>, heure française.</li>
 </ul>
-<p>Le bouton se trouve dans Paramètres, puis Utilisation. Il est réservé aux abonnements commencés avant l'offre. Les horaires précis et les autres conditions sont dans <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">la page officielle</a>.</p>
+<p>Le bouton de remise à zéro se trouve dans Paramètres, puis Utilisation. Il est réservé aux abonnements commencés avant l'offre. Les horaires précis et les autres conditions sont dans <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">la page officielle</a>.</p>
 <blockquote>Quand le compteur ralentit, les idées un peu folles deviennent raisonnables.</blockquote>
 <h2>Ce que j'en ai fait</h2>
 <p>Des jeux ! Trois sont partis d'un <abbr title="Dépôt : l'espace en ligne où sont rangés le code d'un projet et son historique">dépôt</abbr> vide. Chacun avait une première version à télécharger en moins d'une journée.</p>
