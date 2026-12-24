@@ -10,37 +10,37 @@ export const metadata: PostMetadata = {
 const englishContent: PostContent = {
   title: "Four Games Under the Tree",
   description: "Claude usage counts half over Christmas week. Here is what came out of mine: Filou, Sacripants!, Hexaeon and Petit Peuple, in pictures.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude is counting usage at half rate until January 3. I spent the difference on games: a fox who teaches reading, a village to turn upside down, an island to conquer. Plus a tiny people born in mid-December, who have grown a lot since. All of them are free, and the code is public.</p></div>
+  html: `<div class="post-tldr"><p><strong>TL;DR</strong> For the holidays, Claude is counting usage at half rate into early January. I spent the difference on games: a fox who teaches reading, a village to turn upside down, an island to conquer. Plus a tiny people, slightly older, who have grown a lot since. All of them are free, and the code is public.</p></div>
 <hr>
 <p>Santa brought computing time this year.</p>
 <h2>The present</h2>
-<p>Since December 21, <abbr title="Anthropic: the American company that develops the Claude assistant">Anthropic</abbr> has been counting half of whatever you do with <abbr title="Claude: Anthropic's artificial intelligence assistant, which also writes code">Claude</abbr> on most paid plans. The usage bar fills at half speed. There is nothing to switch on.</p>
+<p>For a few days now, <abbr title="Anthropic: the American company that develops the Claude assistant">Anthropic</abbr> has been counting half of whatever you do with <abbr title="Claude: Anthropic's artificial intelligence assistant, which also writes code">Claude</abbr> on most paid plans. The usage bar fills at half speed. There is nothing to switch on.</p>
 <ul>
-<li><strong>Half-rate usage</strong> runs until January 3, 4&nbsp;pm Pacific. That is 1 am on the 4th in France.</li>
-<li><strong>The reset</strong> is a separate, one-time bonus. It clears both the five-hour and the weekly counters. It also expires much sooner: December 24 at 11:59&nbsp;pm Pacific, or <strong>8:59 on Christmas morning</strong> in France.</li>
+<li><strong>Half-rate usage</strong> runs through the holidays, into the first days of January.</li>
+<li><strong>The reset</strong> is a separate, one-time bonus. It clears both the five-hour and the weekly counters. It also expires much sooner: <strong>on Christmas morning</strong>, French time.</li>
 </ul>
-<p>You will find the button in Settings, under Usage. It is only for plans that started before December 21. The rest of the small print is on <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">the official page</a>.</p>
+<p>You will find the button in Settings, under Usage. It is only for plans that started before the offer. Exact times and the rest of the small print are on <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">the official page</a>.</p>
 <blockquote>Slow the meter down, and a silly idea starts to look sensible.</blockquote>
 <h2>What I did with it</h2>
-<p>Games! Three of them began as an empty <abbr title="Repository: the online space that holds a project's code and its history">repository</abbr>. Each had something to download within 24 hours.</p>
-<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Between the evening of December 22 and the morning of December 24, three games started from scratch each had a first downloadable version in under 24 hours: Filou in 15 hours, Sacripants in 9 hours, Hexaeon in 1 hour." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">DECEMBER 22 TO 24</text>
+<p>Games! Three of them began as an empty <abbr title="Repository: the online space that holds a project's code and its history">repository</abbr>. Each had something to download in under a day.</p>
+<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Just before Christmas, over about two days, three games started from scratch each had a first downloadable version in under a day: Sacripants overnight, Hexaeon in about an hour." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">CHRISTMAS WEEK</text>
 <text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Three games from scratch.</text>
 <line x1="114.3" x2="114.3" y1="100" y2="116" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="119.3" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">Dec 23</text>
+<text x="119.3" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">day 2</text>
 <line x1="443.4" x2="443.4" y1="100" y2="116" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="448.4" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">Dec 24</text>
-<text x="44.6" y="136" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, in 15 h</tspan></text>
+<text x="448.4" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">day 3</text>
+<text x="44.6" y="136" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, in a day</tspan></text>
 <rect x="44.6" y="145" width="286.8" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="145" y2="171" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="145" y2="171" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="251.2,150.0 253.2,155.3 258.8,155.5 254.4,159.0 255.9,164.5 251.2,161.4 246.5,164.5 248.0,159.0 243.6,155.5 249.2,155.3" fill="currentColor"></polygon>
-<text x="68.6" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!<tspan font-weight="400" font-size="13" opacity="0.7">, in 9 h</tspan></text>
+<text x="68.6" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!<tspan font-weight="400" font-size="13" opacity="0.7">, overnight</tspan></text>
 <rect x="68.6" y="207" width="378.9" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="207" y2="233" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="207" y2="233" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="190.1,212.0 192.1,217.3 197.7,217.5 193.3,221.0 194.8,226.5 190.1,223.4 185.4,226.5 186.9,221.0 182.5,217.5 188.1,217.3" fill="currentColor"></polygon>
-<text x="282.7" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, in 1 h</tspan></text>
+<text x="282.7" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, in an hour</tspan></text>
 <rect x="282.7" y="269" width="302.0" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="269" y2="295" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="269" y2="295" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
@@ -48,25 +48,25 @@ const englishContent: PostContent = {
 <polygon points="40.0,334.0 42.0,339.3 47.6,339.5 43.2,343.0 44.7,348.5 40.0,345.4 35.3,348.5 36.8,343.0 32.4,339.5 38.0,339.3" fill="currentColor"></polygon>
 <text x="56" y="347" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">first version to download</text>
 </svg>
-<svg viewBox="0 0 320 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Between the evening of December 22 and the morning of December 24, three games started from scratch each had a first downloadable version in under 24 hours: Filou in 15 hours, Sacripants in 9 hours, Hexaeon in 1 hour." class="diagram-svg diagram-narrow">
-<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">DECEMBER 22 TO 24</text>
+<svg viewBox="0 0 320 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Just before Christmas, over about two days, three games started from scratch each had a first downloadable version in under a day: Sacripants overnight, Hexaeon in about an hour." class="diagram-svg diagram-narrow">
+<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">CHRISTMAS WEEK</text>
 <text x="16" y="68" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Three games</text>
 <text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">from scratch.</text>
 <line x1="57.1" x2="57.1" y1="126" y2="142" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="62.1" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">Dec 23</text>
+<text x="62.1" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">day 2</text>
 <line x1="221.7" x2="221.7" y1="126" y2="142" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="226.7" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">Dec 24</text>
-<text x="22.3" y="162" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, in 15 h</tspan></text>
+<text x="226.7" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">day 3</text>
+<text x="22.3" y="162" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, in a day</tspan></text>
 <rect x="22.3" y="171" width="143.4" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="171" y2="197" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="171" y2="197" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="125.6,176.0 127.6,181.3 133.2,181.5 128.8,185.0 130.3,190.5 125.6,187.4 120.9,190.5 122.4,185.0 118.0,181.5 123.6,181.3" fill="currentColor"></polygon>
-<text x="34.3" y="224" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!<tspan font-weight="400" font-size="13" opacity="0.7">, in 9 h</tspan></text>
+<text x="34.3" y="224" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!<tspan font-weight="400" font-size="13" opacity="0.7">, overnight</tspan></text>
 <rect x="34.3" y="233" width="189.5" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="233" y2="259" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="233" y2="259" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="95.1,238.0 97.1,243.3 102.7,243.5 98.3,247.0 99.8,252.5 95.1,249.4 90.4,252.5 91.9,247.0 87.5,243.5 93.1,243.3" fill="currentColor"></polygon>
-<text x="141.3" y="286" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, in 1 h</tspan></text>
+<text x="141.3" y="286" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, in an hour</tspan></text>
 <rect x="141.3" y="295" width="151.0" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="295" y2="321" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="295" y2="321" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
@@ -97,7 +97,7 @@ const englishContent: PostContent = {
 <figure class="game-shot"><img src="/visuals/four-games/hexaeon-hiver.webp" alt="A stone village under the snow, surrounded by white fir trees" width="800" height="500" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">A long winter in the mountains.</figcaption></figure>
 <p><a href="https://github.com/Wifsimster/hexaeon" target="_blank" rel="noopener noreferrer">See Hexaeon on GitHub</a></p>
 <h2>Petit Peuple, the village with a mind</h2>
-<p>This one bends the rules. It was born on December 13, with a first release that same day. I went back to it on the 22nd and 23rd, while the offer was running.</p>
+<p>This one bends the rules. It was born in mid-December, with a first release that same day. I went back to it this week, while the offer was running.</p>
 <figure class="game-shot"><img src="/visuals/four-games/petit-peuple-couverture.webp" alt="A village of red roofs and autumn trees, its people lined up in the foreground" width="1280" height="640" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">"Petit Peuple" means "little people". Watch over them.</figcaption></figure>
 <p>You look after villagers whose faces you come to know. A <abbr title="Large language model, or LLM: the kind of program behind Claude or ChatGPT, which reads and writes text">language model</abbr> does their thinking: they decide what to learn and what to invent. So you need an assistant on your machine to play.</p>
 <figure class="game-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/visuals/four-games/petit-peuple-veillee-still.webp"><img src="/visuals/four-games/petit-peuple-veillee.webp" alt="Villagers listen and dance around the fire in the evening" width="800" height="400" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"></picture><figcaption class="text-gray-500 dark:text-zinc-400">At dusk, everyone gathers by the fire.</figcaption></figure>
@@ -112,37 +112,37 @@ const englishContent: PostContent = {
 const frenchContent: PostContent = {
   title: "Quatre jeux sous le sapin",
   description: "La semaine de Noël, l'usage de Claude compte pour moitié. Voici ce qui est sorti de mon atelier : Filou, Sacripants !, Hexaeon et Petit Peuple, en images.",
-  html: `<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude décompte deux fois moins d'usage jusqu'au 3 janvier. J'en ai profité pour fabriquer des jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir. Et un petit peuple, né mi-décembre, qui a bien grandi. Ils sont tous gratuits, et leur code est public.</p></div>
+  html: `<div class="post-tldr"><p><strong>TL;DR</strong> Pour les fêtes, Claude décompte deux fois moins d'usage jusqu'à début janvier. J'en ai profité pour fabriquer des jeux : un renard qui aide à lire, un village à chahuter, une île à conquérir. Et un petit peuple, un peu plus ancien, qui a bien grandi. Ils sont tous gratuits, et leur code est public.</p></div>
 <hr>
 <p>Cette année, le père Noël a livré des heures de calcul.</p>
 <h2>Le cadeau</h2>
-<p>Depuis le 21 décembre, <abbr title="Anthropic : l'entreprise américaine qui développe l'assistant Claude">Anthropic</abbr> compte à moitié tout ce qu'on fait avec <abbr title="Claude : l'assistant d'intelligence artificielle d'Anthropic, qui sait aussi écrire du code">Claude</abbr> sur la plupart des abonnements payants. La jauge se remplit deux fois moins vite. Il n'y a rien à activer.</p>
+<p>Depuis quelques jours, <abbr title="Anthropic : l'entreprise américaine qui développe l'assistant Claude">Anthropic</abbr> compte à moitié tout ce qu'on fait avec <abbr title="Claude : l'assistant d'intelligence artificielle d'Anthropic, qui sait aussi écrire du code">Claude</abbr> sur la plupart des abonnements payants. La jauge se remplit deux fois moins vite. Il n'y a rien à activer.</p>
 <ul>
-<li><strong>L'usage compté à moitié</strong> dure jusqu'au 3 janvier, 16&nbsp;h en Californie. En France, il sera 1&nbsp;h du matin, le 4.</li>
-<li><strong>La remise à zéro</strong> est un bonus à part, à utiliser une seule fois. Elle vide les compteurs de cinq heures et de la semaine. Elle expire bien plus tôt : le 24 décembre à 23&nbsp;h&nbsp;59 en Californie, soit <strong>8&nbsp;h&nbsp;59 le matin de Noël</strong> en France.</li>
+<li><strong>L'usage compté à moitié</strong> dure toutes les fêtes, jusqu'aux premiers jours de janvier.</li>
+<li><strong>La remise à zéro</strong> est un bonus à part, à utiliser une seule fois. Elle vide les compteurs de cinq heures et de la semaine. Elle expire bien plus tôt : <strong>au matin de Noël</strong>, heure française.</li>
 </ul>
-<p>Le bouton se trouve dans Paramètres, puis Utilisation. Il est réservé aux abonnements commencés avant le 21 décembre. Les autres conditions sont dans <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">la page officielle</a>.</p>
+<p>Le bouton se trouve dans Paramètres, puis Utilisation. Il est réservé aux abonnements commencés avant l'offre. Les horaires précis et les autres conditions sont dans <a href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer">la page officielle</a>.</p>
 <blockquote>Quand le compteur ralentit, les idées un peu folles deviennent raisonnables.</blockquote>
 <h2>Ce que j'en ai fait</h2>
-<p>Des jeux ! Trois sont partis d'un <abbr title="Dépôt : l'espace en ligne où sont rangés le code d'un projet et son historique">dépôt</abbr> vide. Chacun avait une première version à télécharger en moins de 24 heures.</p>
-<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Entre le 22 décembre au soir et le 24 au matin, trois jeux partis de zéro ont chacun eu une première version à télécharger en moins de 24 heures : Filou en 15 heures, Sacripants en 9 heures, Hexaeon en 1 heure." class="diagram-svg diagram-wide">
-<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">DU 22 AU 24 DÉCEMBRE</text>
+<p>Des jeux ! Trois sont partis d'un <abbr title="Dépôt : l'espace en ligne où sont rangés le code d'un projet et son historique">dépôt</abbr> vide. Chacun avait une première version à télécharger en moins d'une journée.</p>
+<svg viewBox="0 0 640 366" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Juste avant Noël, en deux jours environ, trois jeux partis de zéro ont chacun eu une première version à télécharger en moins d’une journée : Sacripants en une nuit, Hexaeon en une heure environ." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">LA SEMAINE DE NOËL</text>
 <text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Trois jeux partis de zéro.</text>
 <line x1="114.3" x2="114.3" y1="100" y2="116" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="119.3" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">23 déc.</text>
+<text x="119.3" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">jour 2</text>
 <line x1="443.4" x2="443.4" y1="100" y2="116" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="448.4" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">24 déc.</text>
-<text x="44.6" y="136" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, en 15 h</tspan></text>
+<text x="448.4" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">jour 3</text>
+<text x="44.6" y="136" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, en une journée</tspan></text>
 <rect x="44.6" y="145" width="286.8" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="145" y2="171" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="145" y2="171" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="251.2,150.0 253.2,155.3 258.8,155.5 254.4,159.0 255.9,164.5 251.2,161.4 246.5,164.5 248.0,159.0 243.6,155.5 249.2,155.3" fill="currentColor"></polygon>
-<text x="68.6" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !<tspan font-weight="400" font-size="13" opacity="0.7">, en 9 h</tspan></text>
+<text x="68.6" y="198" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !<tspan font-weight="400" font-size="13" opacity="0.7">, en une nuit</tspan></text>
 <rect x="68.6" y="207" width="378.9" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="207" y2="233" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="207" y2="233" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="190.1,212.0 192.1,217.3 197.7,217.5 193.3,221.0 194.8,226.5 190.1,223.4 185.4,226.5 186.9,221.0 182.5,217.5 188.1,217.3" fill="currentColor"></polygon>
-<text x="282.7" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, en 1 h</tspan></text>
+<text x="282.7" y="260" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, en une heure</tspan></text>
 <rect x="282.7" y="269" width="302.0" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="114.3" x2="114.3" y1="269" y2="295" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="443.4" x2="443.4" y1="269" y2="295" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
@@ -150,25 +150,25 @@ const frenchContent: PostContent = {
 <polygon points="40.0,334.0 42.0,339.3 47.6,339.5 43.2,343.0 44.7,348.5 40.0,345.4 35.3,348.5 36.8,343.0 32.4,339.5 38.0,339.3" fill="currentColor"></polygon>
 <text x="56" y="347" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">première version à télécharger</text>
 </svg>
-<svg viewBox="0 0 320 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Entre le 22 décembre au soir et le 24 au matin, trois jeux partis de zéro ont chacun eu une première version à télécharger en moins de 24 heures : Filou en 15 heures, Sacripants en 9 heures, Hexaeon en 1 heure." class="diagram-svg diagram-narrow">
-<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">DU 22 AU 24 DÉCEMBRE</text>
+<svg viewBox="0 0 320 392" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Juste avant Noël, en deux jours environ, trois jeux partis de zéro ont chacun eu une première version à télécharger en moins d’une journée : Sacripants en une nuit, Hexaeon en une heure environ." class="diagram-svg diagram-narrow">
+<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">LA SEMAINE DE NOËL</text>
 <text x="16" y="68" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Trois jeux partis</text>
 <text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">de zéro.</text>
 <line x1="57.1" x2="57.1" y1="126" y2="142" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="62.1" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">23 déc.</text>
+<text x="62.1" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">jour 2</text>
 <line x1="221.7" x2="221.7" y1="126" y2="142" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-linecap="round"></line>
-<text x="226.7" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">24 déc.</text>
-<text x="22.3" y="162" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, en 15 h</tspan></text>
+<text x="226.7" y="138" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.6">jour 3</text>
+<text x="22.3" y="162" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou<tspan font-weight="400" font-size="13" opacity="0.7">, en une journée</tspan></text>
 <rect x="22.3" y="171" width="143.4" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="171" y2="197" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="171" y2="197" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="125.6,176.0 127.6,181.3 133.2,181.5 128.8,185.0 130.3,190.5 125.6,187.4 120.9,190.5 122.4,185.0 118.0,181.5 123.6,181.3" fill="currentColor"></polygon>
-<text x="34.3" y="224" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !<tspan font-weight="400" font-size="13" opacity="0.7">, en 9 h</tspan></text>
+<text x="34.3" y="224" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !<tspan font-weight="400" font-size="13" opacity="0.7">, en une nuit</tspan></text>
 <rect x="34.3" y="233" width="189.5" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="233" y2="259" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="233" y2="259" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <polygon points="95.1,238.0 97.1,243.3 102.7,243.5 98.3,247.0 99.8,252.5 95.1,249.4 90.4,252.5 91.9,247.0 87.5,243.5 93.1,243.3" fill="currentColor"></polygon>
-<text x="141.3" y="286" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, en 1 h</tspan></text>
+<text x="141.3" y="286" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon<tspan font-weight="400" font-size="13" opacity="0.7">, en une heure</tspan></text>
 <rect x="141.3" y="295" width="151.0" height="26" rx="8" fill="currentColor" fill-opacity="0.15" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
 <line x1="57.1" x2="57.1" y1="295" y2="321" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
 <line x1="221.7" x2="221.7" y1="295" y2="321" stroke="currentColor" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="3 4"></line>
@@ -199,7 +199,7 @@ const frenchContent: PostContent = {
 <figure class="game-shot"><img src="/visuals/four-games/hexaeon-hiver.webp" alt="Un village de pierre sous la neige, entouré de sapins blancs" width="800" height="500" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">Un long hiver à la montagne.</figcaption></figure>
 <p><a href="https://github.com/Wifsimster/hexaeon" target="_blank" rel="noopener noreferrer">Découvrir Hexaeon sur GitHub</a></p>
 <h2>Petit Peuple, le village qui pense</h2>
-<p>Celui-ci triche un peu. Il est né le 13 décembre, avec une première version publiée le jour même. Je l'ai repris les 22 et 23, pendant l'offre.</p>
+<p>Celui-ci triche un peu. Il est né mi-décembre, avec une première version publiée le jour même. Je l'ai repris cette semaine, pendant l'offre.</p>
 <figure class="game-shot"><img src="/visuals/four-games/petit-peuple-couverture.webp" alt="Un village aux toits rouges et aux arbres d'automne, ses habitants alignés au premier plan" width="1280" height="640" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"><figcaption class="text-gray-500 dark:text-zinc-400">Veille sur eux, regarde-les vivre.</figcaption></figure>
 <p>On veille sur des villageois dont on connaît chaque visage. Un <abbr title="Grand modèle de langage, ou LLM : le type de programme derrière Claude ou ChatGPT, qui lit et écrit du texte">modèle de langage</abbr> leur prête son esprit : ils choisissent quoi apprendre et quoi inventer. Il faut donc un assistant sur sa machine pour jouer.</p>
 <figure class="game-shot"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/visuals/four-games/petit-peuple-veillee-still.webp"><img src="/visuals/four-games/petit-peuple-veillee.webp" alt="Les villageois écoutent et dansent autour du feu, le soir" width="800" height="400" loading="lazy" decoding="async" data-gallery-image="true" class="cursor-pointer"></picture><figcaption class="text-gray-500 dark:text-zinc-400">Le soir, tout le monde se retrouve autour du feu.</figcaption></figure>
