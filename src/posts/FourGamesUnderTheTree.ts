@@ -3,8 +3,7 @@ import type { PostMetadata, PostContent } from '@/lib/posts'
 export const metadata: PostMetadata = {
   slug: 'four-games-under-the-tree',
   date: '2026-12-24',
-  tags: ['AI', 'Software', 'Games'],
-  draft: true
+  tags: ['AI', 'Software', 'Games']
 }
 
 const englishContent: PostContent = {
@@ -24,6 +23,58 @@ const englishContent: PostContent = {
 <blockquote>Slow the meter down, and a silly idea starts to look sensible.</blockquote>
 <h2>What I did with it</h2>
 <p>Four brand new games, made for Christmas! Each began as an empty <abbr title="Repository: the online space that holds a project's code and its history">repository</abbr> and had something to download in under a day.</p>
+<svg viewBox="0 0 640 394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="At public prices, the four games would have cost about 1,800 dollars: 130 for Filou, 480 for Petit Peuple, 490 for Hexaeon and 730 for Sacripants, the most expensive." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">PRODUCTION COST</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">About $1,800 for four games.</text>
+<text x="32" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou</text>
+<text x="608" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$130</text>
+<rect x="32" y="121" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="121" width="102.6" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="120.6,126.0 122.6,131.3 128.2,131.5 123.8,135.0 125.3,140.5 120.6,137.4 115.9,140.5 117.4,135.0 113.0,131.5 118.6,131.3" fill="currentColor"></polygon>
+<text x="32" y="174" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Petit Peuple</text>
+<text x="608" y="174" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$480</text>
+<rect x="32" y="183" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="183" width="378.7" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="396.7,188.0 398.7,193.3 404.3,193.5 399.9,197.0 401.4,202.5 396.7,199.4 392.0,202.5 393.5,197.0 389.1,193.5 394.7,193.3" fill="currentColor"></polygon>
+<text x="32" y="236" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon</text>
+<text x="608" y="236" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$490</text>
+<rect x="32" y="245" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="245" width="386.6" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="404.6,250.0 406.6,255.3 412.2,255.5 407.8,259.0 409.3,264.5 404.6,261.4 399.9,264.5 401.4,259.0 397.0,255.5 402.6,255.3" fill="currentColor"></polygon>
+<text x="32" y="298" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!</text>
+<text x="608" y="298" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$730</text>
+<rect x="32" y="307" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="307" width="576.0" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="594.0,312.0 596.0,317.3 601.6,317.5 597.2,321.0 598.7,326.5 594.0,323.4 589.3,326.5 590.8,321.0 586.4,317.5 592.0,317.3" fill="currentColor"></polygon>
+<text x="32" y="378" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">Estimate at public API prices.</text>
+</svg>
+<svg viewBox="0 0 320 422" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="At public prices, the four games would have cost about 1,800 dollars: 130 for Filou, 480 for Petit Peuple, 490 for Hexaeon and 730 for Sacripants, the most expensive." class="diagram-svg diagram-narrow">
+<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">PRODUCTION COST</text>
+<text x="16" y="68" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">About $1,800</text>
+<text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">for four games.</text>
+<text x="16" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou</text>
+<text x="304" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$130</text>
+<rect x="16" y="149" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="149" width="51.3" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="53.3,154.0 55.3,159.3 60.9,159.5 56.5,163.0 58.0,168.5 53.3,165.4 48.6,168.5 50.1,163.0 45.7,159.5 51.3,159.3" fill="currentColor"></polygon>
+<text x="16" y="202" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Petit Peuple</text>
+<text x="304" y="202" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$480</text>
+<rect x="16" y="211" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="211" width="189.4" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="191.4,216.0 193.4,221.3 199.0,221.5 194.6,225.0 196.1,230.5 191.4,227.4 186.7,230.5 188.2,225.0 183.8,221.5 189.4,221.3" fill="currentColor"></polygon>
+<text x="16" y="264" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon</text>
+<text x="304" y="264" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$490</text>
+<rect x="16" y="273" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="273" width="193.3" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="195.3,278.0 197.3,283.3 202.9,283.5 198.5,287.0 200.0,292.5 195.3,289.4 190.6,292.5 192.1,287.0 187.7,283.5 193.3,283.3" fill="currentColor"></polygon>
+<text x="16" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants!</text>
+<text x="304" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">$730</text>
+<rect x="16" y="335" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="335" width="288.0" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="290.0,340.0 292.0,345.3 297.6,345.5 293.2,349.0 294.7,354.5 290.0,351.4 285.3,354.5 286.8,349.0 282.4,345.5 288.0,345.3" fill="currentColor"></polygon>
+<text x="16" y="406" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">Estimate at public API prices.</text>
+</svg>
+<p>I counted the <abbr title="Token: a small piece of text, the unit an AI reads, writes and bills">tokens</abbr> each game used, then applied public <abbr title="API: direct access to a service for programs, billed here by usage">API</abbr> prices. The count probably runs about 5% low. Opus 5.6 did most of the work. I'm on a subscription, so this bill never came. My own hours are not in it.</p>
 <p>A first version is a sketch. Hexaeon's was little more than foundations. The rest came in small updates.</p>
 <h2>Filou, the fox who teaches reading</h2>
 <p>The Chuts, little creatures of silence, have stolen every sound. The world has faded to a pencil drawing. Each time a child reads, some colour comes back.</p>
@@ -56,7 +107,8 @@ const englishContent: PostContent = {
 <h2>Before you unwrap them</h2>
 <p>All four install on Windows. Only Hexaeon speaks English; the others are in French for now. They are young, and you will probably meet a bug or two.</p>
 <p>AI writes the code fast. It has no idea whether a game is fun. That still takes someone on a sofa with a controller.</p>
-<p><strong>Happy holidays, and enjoy your AI!</strong></p>`
+<p><strong>Happy holidays, and enjoy your AI!</strong></p>
+<p>Have fun with whichever assistant you like best. I can't wait to see what 2027 brings!</p>`
 }
 
 const frenchContent: PostContent = {
@@ -76,6 +128,58 @@ const frenchContent: PostContent = {
 <blockquote>Quand le compteur ralentit, les idées un peu folles deviennent raisonnables.</blockquote>
 <h2>Ce que j'en ai fait</h2>
 <p>Quatre jeux tout neufs, faits pour Noël ! Ils sont partis d'un <abbr title="Dépôt : l'espace en ligne où sont rangés le code d'un projet et son historique">dépôt</abbr> vide. Chacun avait une première version à télécharger en moins d'une journée.</p>
+<svg viewBox="0 0 640 394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les quatre jeux auraient coûté environ 1 800 dollars au tarif public : 130 pour Filou, 480 pour Petit Peuple, 490 pour Hexaeon et 730 pour Sacripants, le plus cher." class="diagram-svg diagram-wide">
+<text x="32" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">COÛT DE PRODUCTION</text>
+<text x="32" y="72" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Environ 1 800 $ pour quatre jeux.</text>
+<text x="32" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou</text>
+<text x="608" y="112" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">130 $</text>
+<rect x="32" y="121" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="121" width="102.6" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="120.6,126.0 122.6,131.3 128.2,131.5 123.8,135.0 125.3,140.5 120.6,137.4 115.9,140.5 117.4,135.0 113.0,131.5 118.6,131.3" fill="currentColor"></polygon>
+<text x="32" y="174" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Petit Peuple</text>
+<text x="608" y="174" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">480 $</text>
+<rect x="32" y="183" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="183" width="378.7" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="396.7,188.0 398.7,193.3 404.3,193.5 399.9,197.0 401.4,202.5 396.7,199.4 392.0,202.5 393.5,197.0 389.1,193.5 394.7,193.3" fill="currentColor"></polygon>
+<text x="32" y="236" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon</text>
+<text x="608" y="236" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">490 $</text>
+<rect x="32" y="245" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="245" width="386.6" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="404.6,250.0 406.6,255.3 412.2,255.5 407.8,259.0 409.3,264.5 404.6,261.4 399.9,264.5 401.4,259.0 397.0,255.5 402.6,255.3" fill="currentColor"></polygon>
+<text x="32" y="298" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !</text>
+<text x="608" y="298" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">730 $</text>
+<rect x="32" y="307" width="576" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="32" y="307" width="576.0" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="594.0,312.0 596.0,317.3 601.6,317.5 597.2,321.0 598.7,326.5 594.0,323.4 589.3,326.5 590.8,321.0 586.4,317.5 592.0,317.3" fill="currentColor"></polygon>
+<text x="32" y="378" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">Estimation au tarif public de l'API.</text>
+</svg>
+<svg viewBox="0 0 320 422" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Les quatre jeux auraient coûté environ 1 800 dollars au tarif public : 130 pour Filou, 480 pour Petit Peuple, 490 pour Hexaeon et 730 pour Sacripants, le plus cher." class="diagram-svg diagram-narrow">
+<text x="16" y="32" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" opacity="0.55" letter-spacing="0.1em">COÛT DE PRODUCTION</text>
+<text x="16" y="68" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">Environ 1 800 $</text>
+<text x="16" y="100" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="650">pour quatre jeux.</text>
+<text x="16" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Filou</text>
+<text x="304" y="140" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">130 $</text>
+<rect x="16" y="149" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="149" width="51.3" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="53.3,154.0 55.3,159.3 60.9,159.5 56.5,163.0 58.0,168.5 53.3,165.4 48.6,168.5 50.1,163.0 45.7,159.5 51.3,159.3" fill="currentColor"></polygon>
+<text x="16" y="202" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Petit Peuple</text>
+<text x="304" y="202" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">480 $</text>
+<rect x="16" y="211" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="211" width="189.4" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="191.4,216.0 193.4,221.3 199.0,221.5 194.6,225.0 196.1,230.5 191.4,227.4 186.7,230.5 188.2,225.0 183.8,221.5 189.4,221.3" fill="currentColor"></polygon>
+<text x="16" y="264" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Hexaeon</text>
+<text x="304" y="264" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">490 $</text>
+<rect x="16" y="273" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="273" width="193.3" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="195.3,278.0 197.3,283.3 202.9,283.5 198.5,287.0 200.0,292.5 195.3,289.4 190.6,292.5 192.1,287.0 187.7,283.5 193.3,283.3" fill="currentColor"></polygon>
+<text x="16" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600">Sacripants !</text>
+<text x="304" y="326" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="end">730 $</text>
+<rect x="16" y="335" width="288" height="26" rx="8" fill="currentColor" fill-opacity="0.05"></rect>
+<rect x="16" y="335" width="288.0" height="26" rx="8" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-opacity="0.22" stroke-width="1"></rect>
+<polygon points="290.0,340.0 292.0,345.3 297.6,345.5 293.2,349.0 294.7,354.5 290.0,351.4 285.3,354.5 286.8,349.0 282.4,345.5 288.0,345.3" fill="currentColor"></polygon>
+<text x="16" y="406" fill="currentColor" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" opacity="0.7">Estimation au tarif public de l'API.</text>
+</svg>
+<p>J'ai compté les <abbr title="Jeton : petit morceau de texte, l'unité que l'IA lit, écrit et facture">jetons</abbr> consommés par chaque jeu, puis appliqué le tarif public de l'<abbr title="API : l'accès direct à un service pour les programmes, facturé ici à la consommation">API</abbr>. Le vrai total dépasse sans doute ce compte d'environ 5 %. L'essentiel vient d'Opus 5.6. Grâce à l'abonnement, je n'ai pas reçu cette facture. Mes heures, elles, ne sont pas comptées.</p>
 <p>Une première version reste une ébauche. Celle de Hexaeon n'était qu'un socle. La suite est arrivée par petites mises à jour.</p>
 <h2>Filou, le renard qui aide à lire</h2>
 <p>Les Chuts ont volé les sons, et le monde n'est plus qu'un dessin au crayon. Quand l'enfant lit, la couleur revient.</p>
@@ -108,7 +212,8 @@ const frenchContent: PostContent = {
 <h2>Avant de déballer</h2>
 <p>Les quatre s'installent sous Windows. Ils sont jeunes, et vous croiserez sûrement un bug ou deux.</p>
 <p>L'IA écrit le code très vite. Elle ne sait pas si un jeu est amusant. Pour ça, il faut encore quelqu'un sur le canapé, une manette à la main.</p>
-<p><strong>Bonnes fêtes, et profitez bien de l'IA !</strong></p>`
+<p><strong>Bonnes fêtes, et profitez bien de l'IA !</strong></p>
+<p>Amusez-vous bien avec votre IA préférée, et vivement les évolutions de 2027 !</p>`
 }
 
 export function getContent(locale: 'fr' | 'en'): PostContent {
