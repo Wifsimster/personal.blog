@@ -57,6 +57,7 @@ import { metadata as sdlcChain09DeliveryMetadata, getContent as getSdlcChain09De
 import { metadata as sdlcChain10QualificationMetadata, getContent as getSdlcChain10QualificationContent } from './SdlcChain10Qualification'
 import { metadata as sdlcChain11MeasureMetadata, getContent as getSdlcChain11MeasureContent } from './SdlcChain11Measure'
 import { metadata as handoverismMetadata, getContent as getHandoverismContent } from './Handoverism'
+import { metadata as fourGamesMetadata, getContent as getFourGamesContent } from './FourGamesUnderTheTree'
 
 export interface PostEntry {
   metadata: PostMetadata
@@ -251,6 +252,10 @@ const postRegistry: Record<string, PostEntry> = {
   'handoverism': {
     metadata: handoverismMetadata,
     getContent: getHandoverismContent
+  },
+  'four-games-under-the-tree': {
+    metadata: fourGamesMetadata,
+    getContent: getFourGamesContent
   },
   'sdlc-chain-01-need': {
     metadata: sdlcChain01NeedMetadata,
